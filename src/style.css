@@ -454,7 +454,7 @@ img, svg { max-width: 100%; }
 .roadmap-item h3 { margin: 0; color: var(--mint); font-size: 15px; }
 .roadmap-item p { margin: 5px 0 0; color: var(--mint); font-size: 12px; }
 
-.download-layout { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: clamp(36px, 8vw, 110px); align-items: center; }
+.download-layout { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: clamp(36px, 8vw, 110px); align-items: start; }
 .download-heading h2 { max-width: 520px; margin: 0; color: var(--mint); font-size: clamp(40px, 5.6vw, 68px); font-weight: 820; letter-spacing: -.065em; line-height: 1.02; }
 .download-copy { max-width: 650px; }
 .download-copy p { margin: 0 0 13px; color: var(--mint); font-size: clamp(16px, 1.55vw, 19px); line-height: 1.7; }
