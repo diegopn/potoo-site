@@ -1,6 +1,7 @@
 title: Potoo IDE
 name: Potoo IDE
 description: IDE desktop em desenvolvimento para aprender lógica com variantes da família Portugol, a pseudolinguagem Calango e a linguagem de programação Potigol.
+potoo_release_version: "0.3.1"
 social_image: "/src/assets/images/potoo-mascot-v4.png"
 social_image_alt:
   pt: "Mascote verde do Potoo IDE empoleirado em um galho."

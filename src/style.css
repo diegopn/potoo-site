@@ -459,21 +459,33 @@ img, svg { max-width: 100%; }
 .download-copy { max-width: 650px; }
 .download-copy p { margin: 0 0 13px; color: var(--mint); font-size: clamp(16px, 1.55vw, 19px); line-height: 1.7; }
 .download-copy p:last-of-type { margin-bottom: 0; }
-.download-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
-.download-button { gap: 11px; }
+.download-platforms { margin-top: 23px; }
+.download-platform-row { display: grid; grid-template-columns: minmax(83px, .38fr) minmax(0, 1.62fr); align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid rgba(255, 255, 255, .22); }
+.download-platform-row:last-child { border-bottom: 1px solid rgba(255, 255, 255, .22); }
+.download-platform-heading { min-width: 0; }
+.download-platform-heading h3 { margin: 0; color: var(--mint); font-size: 14px; font-weight: 820; letter-spacing: -.02em; }
+.download-platform-format { display: block; margin-top: 4px; color: rgba(255, 255, 255, .72); font-size: 10px; font-weight: 720; letter-spacing: .06em; line-height: 1.35; text-transform: uppercase; }
+.download-icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.download-platform-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; min-width: 0; }
+.download-platform--single .download-platform-actions { grid-template-columns: minmax(0, 1fr); }
+.download-button { width: 100%; min-width: 0; min-height: 62px; justify-content: flex-start; gap: 10px; padding: 9px 12px; text-align: left; }
 .download-button .platform-icon { width: 22px; height: 22px; flex: 0 0 22px; }
-:root:not([data-theme="dark"]) .section.deep .download-button--linux,
-:root[data-theme="dark"] .section.deep .download-button--linux,
-:root:not([data-theme="dark"]) .section.deep .download-button--windows,
-:root[data-theme="dark"] .section.deep .download-button--windows { border-color: #AFC8B7; background: #FFFFFF; color: #103B2D; }
-:root:not([data-theme="dark"]) .section.deep .download-button--linux:hover,
-:root[data-theme="dark"] .section.deep .download-button--linux:hover,
-:root:not([data-theme="dark"]) .section.deep .download-button--windows:hover,
-:root[data-theme="dark"] .section.deep .download-button--windows:hover { border-color: #92B69D; background: #F4F8F4; color: #103B2D; }
-:root:not([data-theme="dark"]) .section.deep .download-button--linux span,
-:root[data-theme="dark"] .section.deep .download-button--linux span,
-:root:not([data-theme="dark"]) .section.deep .download-button--windows span,
-:root[data-theme="dark"] .section.deep .download-button--windows span { color: #103B2D; }
+.download-button-copy { display: grid; min-width: 0; gap: 3px; color: inherit; line-height: 1.2; }
+#download .download-button-copy { color: inherit; }
+#download .download-button-copy strong { color: inherit; font-size: 12px; font-weight: 850; letter-spacing: .01em; }
+#download .download-button-copy small { color: inherit; font-size: 10px; font-weight: 640; line-height: 1.3; opacity: .72; }
+#download .download-button--primary { border-color: #AFC8B7; background: #FFFFFF; color: #103B2D; }
+#download .download-button--primary:hover { border-color: #92B69D; background: #F4F8F4; color: #103B2D; }
+#download .download-button--arm { border-color: #7F9F87; background: transparent; color: #103B2D; }
+#download .download-button--arm:hover { border-color: #4C7D5A; background: #F4F8F4; color: #103B2D; }
+#download .download-button:focus-visible { outline: 3px solid var(--sea); outline-offset: 3px; }
+#download .download-platform-heading h3 { color: #103B2D; }
+#download .download-platform-format { color: #397553; }
+:root[data-theme="dark"] #download .download-platform-heading h3 { color: #FFFFFF; }
+:root[data-theme="dark"] #download .download-platform-format { color: rgba(255, 255, 255, .7); }
+:root[data-theme="dark"] #download .download-button--arm { border-color: rgba(255, 255, 255, .58); color: #FFFFFF; }
+:root[data-theme="dark"] #download .download-button--arm:hover { border-color: #FFFFFF; background: rgba(255, 255, 255, .08); color: #FFFFFF; }
+:root[data-theme="dark"] #download .download-button--arm .platform-icon { filter: brightness(0) invert(1); }
 .download-meta { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; margin: 52px 0 0; padding: 22px 0 0; border-top: 1px solid rgba(255, 255, 255, .24); }
 .download-meta div { min-width: 0; }
 .download-meta dt { color: var(--mint); font-size: 11px; font-weight: 800; letter-spacing: .09em; }
@@ -749,9 +761,20 @@ img, svg { max-width: 100%; }
 :root:not([data-theme="dark"]) #download .download-copy p,
 :root:not([data-theme="dark"]) #download .download-meta dd { color: #225B42; }
 :root:not([data-theme="dark"]) #download .download-meta { border-color: #C7D9CB; }
-:root:not([data-theme="dark"]) #download .download-button--linux,
-:root:not([data-theme="dark"]) #download .download-button--windows { border-color: #AFC8B7; background: #FFFFFF; color: #103B2D; }
-:root:not([data-theme="dark"]) #download .download-button--linux:hover,
-:root:not([data-theme="dark"]) #download .download-button--windows:hover { border-color: #92B69D; background: #F4F8F4; color: #103B2D; }
-:root:not([data-theme="dark"]) #download .download-button span { color: #103B2D; }
+:root:not([data-theme="dark"]) #download .download-platform-row { border-color: #C7D9CB; }
 :root[data-theme="dark"] .section#download { background: #10251B; }
+
+@media (max-width: 950px) {
+  #download .download-layout { grid-template-columns: 1fr; gap: 28px; }
+  #download .download-copy { max-width: 760px; }
+}
+@media (max-width: 540px) {
+  .download-platform-row { grid-template-columns: 1fr; gap: 9px; padding: 13px 0; }
+  .download-platform-heading { display: flex; align-items: baseline; gap: 9px; }
+  .download-platform-format { margin-top: 0; }
+  .download-platform-actions { gap: 8px; }
+  .download-button { min-height: 58px; gap: 8px; padding: 8px 10px; }
+  .download-button .platform-icon { width: 19px; height: 19px; flex-basis: 19px; }
+  #download .download-button-copy strong { font-size: 11px; }
+  #download .download-button-copy small { font-size: 9px; }
+}

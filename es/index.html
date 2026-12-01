@@ -26,7 +26,7 @@ translations:
             <a class="button" href="#download">Descargar ahora <span aria-hidden="true">↓</span></a>
             <a class="button secondary" href="{{ page.manual_path | relative_url }}">Lee el manual <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="hero-status"><span class="status-dot" aria-hidden="true"></span>En desarrollo · versión 0.2.0</p>
+          <p class="hero-status"><span class="status-dot" aria-hidden="true"></span>En desarrollo · versión {{ site.potoo_release_version }}</p>
         </div>
         <div>
           <div class="hero-stage">
@@ -144,14 +144,14 @@ translations:
             <h2>Descarga Potoo IDE</h2>
           </div>
           <div class="download-copy">
-            <p>La versión 0.2.0 ya está disponible para Linux y Windows.</p>
-            <p>Descarga el paquete compatible con tu sistema.</p>
+            <p>La versión {{ site.potoo_release_version }} ya está disponible para Linux, Windows y macOS.</p>
+            <p>Elige la plataforma y la arquitectura compatibles con tu equipo.</p>
             {% include download-buttons.html %}
           </div>
         </div>
         <dl class="download-meta">
-          <div><dt>Formato</dt><dd>Flatpak · Instalador .exe</dd></div>
-          <div><dt>Plataforma</dt><dd>Linux x86_64 · Windows x64</dd></div>
+          <div><dt>Formatos</dt><dd>Flatpak · .exe · .dmg</dd></div>
+          <div><dt>Plataformas</dt><dd>Linux · Windows · macOS Apple Silicon</dd></div>
           <div><dt>Licencia</dt><dd>GPL-3.0-or-later</dd></div>
           <div><dt>Tecnologías</dt><dd>Rust · GTK 4 · Relm4</dd></div>
         </dl>
