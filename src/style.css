@@ -470,6 +470,10 @@ img, svg { max-width: 100%; }
 .download-platform--single .download-platform-actions { grid-template-columns: minmax(0, 1fr); }
 .download-button { width: 100%; min-width: 0; min-height: 62px; justify-content: flex-start; gap: 10px; padding: 9px 12px; text-align: left; }
 .download-button .platform-icon { width: 22px; height: 22px; flex: 0 0 22px; }
+/* Keep SVG symbols and their instances aligned with each button's foreground. */
+#download .download-button .platform-icon,
+#download .download-button .platform-icon use,
+#download .download-icon-sprite * { color: inherit; }
 .download-button-copy { display: grid; min-width: 0; gap: 3px; color: inherit; line-height: 1.2; }
 #download .download-button-copy { color: inherit; }
 #download .download-button-copy strong { color: inherit; font-size: 12px; font-weight: 850; letter-spacing: .01em; }
@@ -487,7 +491,6 @@ img, svg { max-width: 100%; }
 :root[data-theme="dark"] #download .download-button--primary:hover { border-color: #D5F3E2; background: #D5F3E2; color: #103B2D; }
 :root[data-theme="dark"] #download .download-button--arm { border-color: rgba(255, 255, 255, .58); color: #FFFFFF; }
 :root[data-theme="dark"] #download .download-button--arm:hover { border-color: #FFFFFF; background: rgba(255, 255, 255, .08); color: #FFFFFF; }
-:root[data-theme="dark"] #download .download-button--arm .platform-icon { filter: brightness(0) invert(1); }
 .download-meta { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; margin: 52px 0 0; padding: 22px 0 0; border-top: 1px solid rgba(255, 255, 255, .24); }
 .download-meta div { min-width: 0; }
 .download-meta dt { color: var(--mint); font-size: 11px; font-weight: 800; letter-spacing: .09em; }
