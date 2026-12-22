@@ -1,0 +1,329 @@
+{
+  "pt": [
+    {
+      "title": "Começar",
+      "text": "Na tela inicial, selecione Novo projeto para começar. Para retomar um trabalho, escolha um programa recente, uma pasta de projeto ou um arquivo existente.",
+      "images": [
+        {
+          "file": "welcome",
+          "caption": "Tela inicial com as opções de criação e abertura."
+        }
+      ]
+    },
+    {
+      "title": "Escolher a linguagem",
+      "text": "Em Novo projeto, procure a linguagem ou use as categorias para filtrar a lista. Selecione uma opção e avance para os detalhes do projeto.",
+      "images": [
+        {
+          "file": "project-language",
+          "caption": "Seleção de linguagem na criação do projeto."
+        },
+        {
+          "file": "language-choice",
+          "caption": "Categorias e busca de linguagens e pseudolinguagens."
+        }
+      ]
+    },
+    {
+      "title": "Configurar o projeto",
+      "text": "Informe o nome e a pasta onde o projeto será criado. Para Portugol, escolha também a variante desejada. Confira a pasta de destino e selecione Criar projeto.",
+      "images": [
+        {
+          "file": "variant-choice",
+          "caption": "Detalhes do projeto com a escolha da variante de Portugol."
+        },
+        {
+          "file": "variant-detail",
+          "caption": "Exemplo de seleção de Mapler."
+        }
+      ]
+    },
+    {
+      "title": "Organizar arquivos",
+      "text": "Na barra Arquivos, use o botão de adicionar para criar um novo arquivo ou uma nova pasta. Informe o nome e confira o local antes de confirmar. Selecione um arquivo na árvore para editá-lo.",
+      "images": [
+        {
+          "file": "new-file",
+          "caption": "Criação de um arquivo no projeto."
+        },
+        {
+          "file": "new-folder",
+          "caption": "Criação de uma pasta no projeto."
+        }
+      ]
+    },
+    {
+      "title": "Editar e executar",
+      "text": "Escreva o algoritmo na aba do editor e salve as alterações. Selecione Executar para iniciar o programa. Na parte inferior, consulte Saída e Problemas; quando o programa solicitar dados, use o campo de entrada. Use o botão Salvar ou Ctrl+S (⌘S no macOS). Para abrir um arquivo, use Ctrl+O (⌘O no macOS).",
+      "images": [],
+      "example_title": "Experimente com Portugol Studio 2.0",
+      "example_description": "Crie um projeto dessa variante, substitua o código pelo exemplo e execute. A saída esperada é Olá, mundo!"
+    },
+    {
+      "title": "Aprender e depurar",
+      "text": "Abra Aprenda enquanto programa para consultar a explicação da linha e os problemas disponíveis. No painel do depurador, selecione Iniciar depuração e use Avançar um passo para acompanhar a execução e os valores das variáveis. Os recursos disponíveis variam por linguagem.",
+      "images": [
+        {
+          "file": "learning",
+          "caption": "Painel Aprenda enquanto programa ao lado do editor."
+        },
+        {
+          "file": "debugger",
+          "caption": "Depurador antes do início da sessão."
+        }
+      ]
+    },
+    {
+      "title": "Prévia de jogos com Potigol",
+      "text": "Em um projeto Potigol, abra a Prévia do jogo pelo painel lateral. Ao executar um programa que usa a biblioteca de jogos Jerimum, a prévia exibe a saída gráfica. O painel permite abrir a prévia em uma janela.",
+      "images": [
+        {
+          "file": "game-preview",
+          "caption": "Prévia gráfica de um programa Potigol."
+        }
+      ]
+    },
+    {
+      "title": "Simular o robô no AP CSP",
+      "text": "Em um projeto de pseudocódigo AP CSP, abra o Simulador. A grade mostra a posição e a direção do robô, além dos obstáculos. A posição acompanha a execução e a depuração. Use Reiniciar mundo quando a execução estiver parada.",
+      "images": [
+        {
+          "file": "robot",
+          "caption": "Simulador do mundo do robô AP CSP."
+        }
+      ]
+    },
+    {
+      "title": "Ajustar a interface",
+      "text": "Abra Configurações para escolher o tema, o tamanho da fonte, a numeração de linhas, a quebra automática e o recuo. O idioma da interface é aplicado após salvar e reiniciar o aplicativo. Em Sobre, consulte informações do projeto e links úteis.",
+      "images": [
+        {
+          "file": "settings",
+          "caption": "Opções de aparência, editor e interface."
+        },
+        {
+          "file": "about",
+          "caption": "Tela Sobre o Potoo IDE."
+        }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "title": "Getting started",
+      "text": "On the start screen, select New project to begin. To resume work, choose a recent program, a project folder, or an existing file.",
+      "images": [
+        {
+          "file": "welcome",
+          "caption": "Start screen with creation and opening options."
+        }
+      ]
+    },
+    {
+      "title": "Choose a language",
+      "text": "In New project, search for a language or use the categories to filter the list. Select an option and continue to the project details.",
+      "images": [
+        {
+          "file": "project-language",
+          "caption": "Language selection when creating a project."
+        },
+        {
+          "file": "language-choice",
+          "caption": "Categories and search for languages and pseudolanguages."
+        }
+      ]
+    },
+    {
+      "title": "Configure the project",
+      "text": "Enter the name and destination folder. For Portugol, also select the desired variant. Check the destination and select Create project.",
+      "images": [
+        {
+          "file": "variant-choice",
+          "caption": "Project details with the Portugol variant selector."
+        },
+        {
+          "file": "variant-detail",
+          "caption": "Example of selecting Mapler."
+        }
+      ]
+    },
+    {
+      "title": "Organize files",
+      "text": "In the Files sidebar, use the add button to create a file or folder. Enter a name and check the location before confirming. Select a file in the tree to edit it.",
+      "images": [
+        {
+          "file": "new-file",
+          "caption": "Creating a file in the project."
+        },
+        {
+          "file": "new-folder",
+          "caption": "Creating a folder in the project."
+        }
+      ]
+    },
+    {
+      "title": "Edit and run",
+      "text": "Write the algorithm in the editor tab and save your changes. Select Run to start the program. Check Output and Problems below the editor. When the program requests data, use the input field. Use Save or Ctrl+S (⌘S on macOS). To open a file, use Ctrl+O (⌘O on macOS).",
+      "images": [],
+      "example_title": "Try it with Portugol Studio 2.0",
+      "example_description": "Create a project in this variant, replace the code with the example, and run it. The expected output is Olá, mundo!"
+    },
+    {
+      "title": "Learn and debug",
+      "text": "Open Learn as you code to review the line explanation and available exercises. In the debugger panel, select Start debugging and use Step once to follow execution and variable values. Available features vary by language.",
+      "images": [
+        {
+          "file": "learning",
+          "caption": "Learn as you code panel beside the editor."
+        },
+        {
+          "file": "debugger",
+          "caption": "Debugger before a session starts."
+        }
+      ]
+    },
+    {
+      "title": "Preview games with Potigol",
+      "text": "In a Potigol project, open Game preview from the side panel. When a program using the Jerimum game library runs, the preview displays its graphics. The panel can open the preview in a window.",
+      "images": [
+        {
+          "file": "game-preview",
+          "caption": "Graphical preview of a Potigol program."
+        }
+      ]
+    },
+    {
+      "title": "Simulate the AP CSP robot",
+      "text": "In an AP CSP pseudocode project, open the Simulator. The grid shows the robot’s position and direction and the obstacles. The position follows execution and debugging. Use Reset world when execution is stopped.",
+      "images": [
+        {
+          "file": "robot",
+          "caption": "AP CSP robot world simulator."
+        }
+      ]
+    },
+    {
+      "title": "Adjust the interface",
+      "text": "Open Settings to choose the theme, font size, line numbers, word wrap, and indentation. The interface language takes effect after saving and restarting the app. Open About for project information and useful links.",
+      "images": [
+        {
+          "file": "settings",
+          "caption": "Appearance, editor, and interface options."
+        },
+        {
+          "file": "about",
+          "caption": "About Potoo IDE screen."
+        }
+      ]
+    }
+  ],
+  "es": [
+    {
+      "title": "Primeros pasos",
+      "text": "En la pantalla inicial, selecciona Nuevo proyecto para comenzar. Para retomar un trabajo, elige un programa reciente, una carpeta de proyecto o un archivo existente.",
+      "images": [
+        {
+          "file": "welcome",
+          "caption": "Pantalla inicial con opciones para crear y abrir."
+        }
+      ]
+    },
+    {
+      "title": "Elegir el lenguaje",
+      "text": "En Nuevo proyecto, busca un lenguaje o usa las categorías para filtrar la lista. Selecciona una opción y continúa a los detalles del proyecto.",
+      "images": [
+        {
+          "file": "project-language",
+          "caption": "Selección de lenguaje al crear un proyecto."
+        },
+        {
+          "file": "language-choice",
+          "caption": "Categorías y búsqueda de lenguajes y pseudolenguajes."
+        }
+      ]
+    },
+    {
+      "title": "Configurar el proyecto",
+      "text": "Introduce el nombre y la carpeta de destino. Para Portugol, elige también la variante deseada. Comprueba el destino y selecciona Crear proyecto.",
+      "images": [
+        {
+          "file": "variant-choice",
+          "caption": "Detalles del proyecto con el selector de variante de Portugol."
+        },
+        {
+          "file": "variant-detail",
+          "caption": "Ejemplo de selección de Mapler."
+        }
+      ]
+    },
+    {
+      "title": "Organizar archivos",
+      "text": "En la barra Archivos, usa el botón de añadir para crear un archivo o una carpeta. Escribe el nombre y comprueba la ubicación antes de confirmar. Selecciona un archivo en el árbol para editarlo.",
+      "images": [
+        {
+          "file": "new-file",
+          "caption": "Creación de un archivo en el proyecto."
+        },
+        {
+          "file": "new-folder",
+          "caption": "Creación de una carpeta en el proyecto."
+        }
+      ]
+    },
+    {
+      "title": "Editar y ejecutar",
+      "text": "Escribe el algoritmo en la pestaña del editor y guarda los cambios. Selecciona Ejecutar para iniciar el programa. Consulta Salida y Problemas debajo del editor. Cuando el programa solicite datos, usa el campo de entrada. Usa Guardar o Ctrl+S (⌘S en macOS). Para abrir un archivo, usa Ctrl+O (⌘O en macOS).",
+      "images": [],
+      "example_title": "Prueba con Portugol Studio 2.0",
+      "example_description": "Crea un proyecto de esta variante, sustituye el código por el ejemplo y ejecútalo. La salida esperada es Olá, mundo!"
+    },
+    {
+      "title": "Aprender y depurar",
+      "text": "Abre Aprende mientras programas para consultar la explicación de la línea y los ejercicios disponibles. En el depurador, selecciona Iniciar depuración y usa Avanzar un paso para seguir la ejecución y los valores de las variables. Los recursos varían según el lenguaje.",
+      "images": [
+        {
+          "file": "learning",
+          "caption": "Panel Aprende mientras programas junto al editor."
+        },
+        {
+          "file": "debugger",
+          "caption": "Depurador antes de iniciar la sesión."
+        }
+      ]
+    },
+    {
+      "title": "Previsualizar juegos con Potigol",
+      "text": "En un proyecto Potigol, abre la Vista previa del juego desde el panel lateral. Al ejecutar un programa que usa la biblioteca de juegos Jerimum, la vista previa muestra los gráficos. El panel permite abrirla en una ventana.",
+      "images": [
+        {
+          "file": "game-preview",
+          "caption": "Vista previa gráfica de un programa Potigol."
+        }
+      ]
+    },
+    {
+      "title": "Simular el robot de AP CSP",
+      "text": "En un proyecto de pseudocódigo AP CSP, abre el Simulador. La cuadrícula muestra la posición y dirección del robot y los obstáculos. La posición sigue la ejecución y la depuración. Usa Reiniciar mundo cuando la ejecución esté detenida.",
+      "images": [
+        {
+          "file": "robot",
+          "caption": "Simulador del mundo del robot AP CSP."
+        }
+      ]
+    },
+    {
+      "title": "Ajustar la interfaz",
+      "text": "Abre Configuración para elegir el tema, tamaño de fuente, números de línea, ajuste de texto y sangría. El idioma se aplica después de guardar y reiniciar la aplicación. En Acerca de encontrarás información del proyecto y enlaces útiles.",
+      "images": [
+        {
+          "file": "settings",
+          "caption": "Opciones de apariencia, editor e interfaz."
+        },
+        {
+          "file": "about",
+          "caption": "Pantalla Acerca de Potoo IDE."
+        }
+      ]
+    }
+  ]
+}

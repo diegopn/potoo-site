@@ -1,0 +1,28 @@
+{% if page.lang == 'pt-BR' %}{% assign guide = site.data.app_guide.pt %}{% elsif page.lang == 'es' %}{% assign guide = site.data.app_guide.es %}{% else %}{% assign guide = site.data.app_guide.en %}{% endif %}
+<section id="fluxo">
+  <p class="kicker">03 · {{ include.kicker }}</p>
+  <h2>{{ include.title }}</h2>
+  <p>{{ include.intro }}</p>
+  {% for step in guide %}
+  <div class="manual-app-step">
+    <h3>{{ forloop.index }}. {{ step.title | escape }}</h3>
+    <p>{{ step.text | escape }}</p>
+    {% if step.example_title %}
+      <h4>{{ step.example_title | escape }}</h4>
+      <p>{{ step.example_description | escape }}</p>
+      <pre class="manual-code"><code>programa {
+    funcao inicio() {
+        escreva("Olá, mundo!")
+    }
+}</code></pre>
+    {% endif %}
+    {% for shot in step.images %}
+      {% capture image_path %}/src/assets/images/manual/{{ shot.file }}.png{% endcapture %}
+      <figure class="manual-screenshot">
+        <a href="{{ image_path | relative_url }}"><img src="{{ image_path | relative_url }}" alt="{{ shot.caption | escape }}" width="1920" height="1005" loading="lazy" decoding="async"></a>
+        <figcaption>{{ shot.caption | escape }}</figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>

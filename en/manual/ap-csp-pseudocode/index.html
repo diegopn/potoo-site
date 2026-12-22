@@ -21,7 +21,7 @@ body_class: manual-page
     <p class="kicker">Educational reference · assessment notation</p>
     <h1>AP CSP Pseudocode</h1>
     <p class="manual-intro">College Board notation for AP CSP algorithms and exams.</p>
-    <p class="manual-meta manual-publication-meta"><span><b>Manual edition</b> 1st edition</span><span><b>Edition baseline</b> 0.2.0</span><span><b>Updated</b> November 18, 2026</span></p>
+    <p class="manual-meta manual-publication-meta"><span><b>Manual edition</b> 1st edition</span><span><b>Edition baseline</b> 0.2.0</span><span><b>Updated</b> December 22, 2026</span></p>
     <p class="manual-meta manual-author-meta"><span><b>Manual author</b> Diego Pereira do Nascimento · <a href="https://orcid.org/0009-0008-6487-9890">ORCID 0009-0008-6487-9890</a></span></p>
   </div></section>
   <div class="manual-body"><div class="wrap manual-layout">
@@ -42,13 +42,14 @@ body_class: manual-page
         <li><a href="#semantica-listas">List semantics and procedure tracing</a></li>
         <li><a href="#limites">Validity and limits</a></li>
         <li><a href="#fontes">References</a></li>
+        <li><a href="#interpretador">Interpreter</a></li>
       </ol>
     </aside>
     <article class="manual-content">
       <section id="sobre">
         <p class="kicker">01 · overview</p>
         <h2>What is AP CSP pseudocode</h2>
-<p>AP CSP pseudocode is a set of conventions the College Board uses to present and discuss algorithms in the AP Computer Science Principles course and exam. The notation uses readable keywords and consistent symbols so learners can reason about logic without relying on a particular compiler.</p><p>It is an assessment notation, not a development environment or a complete executable language. The goal is to interpret logic and apply computing concepts.</p><div class="manual-note" data-potoo-support="0.4.0"><strong>In Potoo IDE 0.4.0:</strong> The IDE runs <code>.apcsp</code> files with its implemented subset of the College Board notation. AP CSP robot commands require a grid that is not available in this release.</div>
+<p>AP CSP pseudocode is a set of conventions the College Board uses to present and discuss algorithms in the AP Computer Science Principles course and exam. The notation uses readable keywords and consistent symbols so learners can reason about logic without relying on a particular compiler.</p><p>It is an assessment notation, not a development environment or a complete executable language. The goal is to interpret logic and apply computing concepts.</p><div class="manual-note" data-potoo-support="0.4.0"><strong>In Potoo IDE 0.4.0:</strong> The IDE runs <code>.apcsp</code> files with its implemented subset of the College Board notation. The Simulator panel displays the grid and follows the robot commands.</div>
       </section>
       <section id="contexto">
         <p class="kicker">02 · curriculum context</p>
@@ -169,6 +170,7 @@ DISPLAY(answer)</code></pre>
         <h2>References</h2>
 <ul><li><a href="https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf">Official AP Computer Science Principles exam reference sheet (2026)</a>.</li><li><a href="https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf?course=ap-computer-science-principles">Official course and exam description</a>, with the curriculum framework.</li><li><a href="https://apcentral.collegeboard.org/courses/ap-computer-science-principles">Official AP CSP course page</a>.</li></ul><p>Use the reference sheet provided for your exam year when answering assessment questions.</p>
       </section>
+      {% include release-interpreter-detail.html slug="ap-csp-pseudocode" %}
     </article>
   </div>
   <section class="wrap manual-cta"><div><h2>Return to the Potoo IDE Manual</h2><p>Explore the other references and project information.</p></div><a class="button" href="{{ page.manual_path | relative_url }}">Open the Manual <span aria-hidden="true">↗</span></a></section>

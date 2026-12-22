@@ -1,0 +1,281 @@
+{
+  "pt": {
+    "heading": "Recursos por linguagem",
+    "intro": "Na versão 0.4.0, os nove perfis oferecem execução, diagnósticos, depuração passo a passo e orientação didática. O autocompletar contextual está disponível nos seis perfis indicados. A orientação depende da linha e pode incluir problemas de aprendizagem quando houver material aplicável.",
+    "cols": [
+      "Linguagem",
+      "Arquivo",
+      "Autocompletar",
+      "Depuração",
+      "Orientação"
+    ],
+    "yes": "Disponível",
+    "no": "Indisponível",
+    "special": "A prévia de jogos aparece em Potigol; o simulador de robô aparece em AP CSP.",
+    "inter": "Interpretador de",
+    "usage": "Usar no Potoo IDE",
+    "steps": [
+      "Crie um projeto com este perfil ou abra um arquivo com a extensão indicada.",
+      "Salve o código e selecione Executar. Responda às solicitações na aba Saída.",
+      "Abra o depurador, selecione Iniciar depuração e avance um passo para observar a execução."
+    ],
+    "repo": "Repositório do interpretador",
+    "reference": "Referência da linguagem",
+    "profiles": [
+      {
+        "name": "Portugol Studio 2.0",
+        "ext": "por",
+        "completion": true
+      },
+      {
+        "name": "VisuAlg",
+        "ext": "alg",
+        "completion": true
+      },
+      {
+        "name": "G-Portugol",
+        "ext": "gpt",
+        "completion": true
+      },
+      {
+        "name": "Mapler",
+        "ext": "mapler",
+        "completion": true
+      },
+      {
+        "name": "Calango",
+        "ext": "clg",
+        "completion": true
+      },
+      {
+        "name": "Potigol",
+        "ext": "poti",
+        "completion": true
+      },
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "completion": false
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "completion": false
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "completion": false
+      }
+    ],
+    "interpreters": [
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "slug": "pseint",
+        "repo": "potoo-pseint-interpreter",
+        "description": "O interpretador executa o pseudocódigo de PSeInt com entrada e saída, decisões, repetições, vetores e subprocessos. A referência do PSeInt original inclui perfis cujas opções podem variar em relação ao IDE."
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "slug": "sl",
+        "repo": "potoo-sl-interpreter",
+        "description": "O interpretador executa programas SL com declarações, expressões, controle de fluxo e rotinas. A extensão usada no IDE é .sl."
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "slug": "ap-csp-pseudocode",
+        "repo": "potoo-ap-csp-pseudocode-interpreter",
+        "description": "O interpretador executa o subconjunto de pseudocódigo AP CSP implementado no IDE. Os comandos de robô usam a grade do painel Simulador."
+      }
+    ]
+  },
+  "en": {
+    "heading": "Features by language",
+    "intro": "In version 0.4.0, all nine profiles provide execution, diagnostics, step debugging, and learning guidance. Contextual completion is available for the six profiles marked in the table. Guidance depends on the current line and may include exercises when relevant material is available.",
+    "cols": [
+      "Language",
+      "File",
+      "Completion",
+      "Debugging",
+      "Guidance"
+    ],
+    "yes": "Available",
+    "no": "Unavailable",
+    "special": "Game preview is available for Potigol and the robot simulator for AP CSP.",
+    "inter": "Interpreter for",
+    "usage": "Using it in Potoo IDE",
+    "steps": [
+      "Create a project with this profile or open a file with the indicated extension.",
+      "Save the code and select Run. Respond to input requests in the Output tab.",
+      "Open the debugger, select Start debugging, and step forward to observe execution."
+    ],
+    "repo": "Interpreter repository",
+    "reference": "Language reference",
+    "profiles": [
+      {
+        "name": "Portugol Studio 2.0",
+        "ext": "por",
+        "completion": true
+      },
+      {
+        "name": "VisuAlg",
+        "ext": "alg",
+        "completion": true
+      },
+      {
+        "name": "G-Portugol",
+        "ext": "gpt",
+        "completion": true
+      },
+      {
+        "name": "Mapler",
+        "ext": "mapler",
+        "completion": true
+      },
+      {
+        "name": "Calango",
+        "ext": "clg",
+        "completion": true
+      },
+      {
+        "name": "Potigol",
+        "ext": "poti",
+        "completion": true
+      },
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "completion": false
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "completion": false
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "completion": false
+      }
+    ],
+    "interpreters": [
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "slug": "pseint",
+        "repo": "potoo-pseint-interpreter",
+        "description": "The interpreter runs PSeInt pseudocode with input and output, decisions, loops, arrays, and subprocesses. The original PSeInt reference includes profiles whose options may differ in the IDE."
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "slug": "sl",
+        "repo": "potoo-sl-interpreter",
+        "description": "The interpreter runs SL programs with declarations, expressions, control flow, and routines. The IDE uses the .sl extension."
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "slug": "ap-csp-pseudocode",
+        "repo": "potoo-ap-csp-pseudocode-interpreter",
+        "description": "The interpreter runs the subset of AP CSP pseudocode implemented in the IDE. Robot commands use the grid in the Simulator panel."
+      }
+    ]
+  },
+  "es": {
+    "heading": "Recursos por lenguaje",
+    "intro": "En la versión 0.4.0, los nueve perfiles ofrecen ejecución, diagnósticos, depuración paso a paso y orientación didáctica. El autocompletado contextual está disponible en los seis perfiles indicados. La orientación depende de la línea y puede incluir ejercicios cuando hay material aplicable.",
+    "cols": [
+      "Lenguaje",
+      "Archivo",
+      "Autocompletado",
+      "Depuración",
+      "Orientación"
+    ],
+    "yes": "Disponible",
+    "no": "No disponible",
+    "special": "La vista previa de juegos está disponible en Potigol y el simulador de robot en AP CSP.",
+    "inter": "Intérprete de",
+    "usage": "Uso en Potoo IDE",
+    "steps": [
+      "Crea un proyecto con este perfil o abre un archivo con la extensión indicada.",
+      "Guarda el código y selecciona Ejecutar. Responde a las solicitudes en la pestaña Salida.",
+      "Abre el depurador, selecciona Iniciar depuración y avanza un paso para observar la ejecución."
+    ],
+    "repo": "Repositorio del intérprete",
+    "reference": "Referencia del lenguaje",
+    "profiles": [
+      {
+        "name": "Portugol Studio 2.0",
+        "ext": "por",
+        "completion": true
+      },
+      {
+        "name": "VisuAlg",
+        "ext": "alg",
+        "completion": true
+      },
+      {
+        "name": "G-Portugol",
+        "ext": "gpt",
+        "completion": true
+      },
+      {
+        "name": "Mapler",
+        "ext": "mapler",
+        "completion": true
+      },
+      {
+        "name": "Calango",
+        "ext": "clg",
+        "completion": true
+      },
+      {
+        "name": "Potigol",
+        "ext": "poti",
+        "completion": true
+      },
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "completion": false
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "completion": false
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "completion": false
+      }
+    ],
+    "interpreters": [
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "slug": "pseint",
+        "repo": "potoo-pseint-interpreter",
+        "description": "El intérprete ejecuta pseudocódigo de PSeInt con entrada y salida, decisiones, bucles, vectores y subprocesos. La referencia original de PSeInt incluye perfiles cuyas opciones pueden variar en el IDE."
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "slug": "sl",
+        "repo": "potoo-sl-interpreter",
+        "description": "El intérprete ejecuta programas SL con declaraciones, expresiones, control de flujo y rutinas. El IDE usa la extensión .sl."
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "slug": "ap-csp-pseudocode",
+        "repo": "potoo-ap-csp-pseudocode-interpreter",
+        "description": "El intérprete ejecuta el subconjunto de pseudocódigo AP CSP implementado en el IDE. Los comandos de robot usan la cuadrícula del panel Simulador."
+      }
+    ]
+  }
+}

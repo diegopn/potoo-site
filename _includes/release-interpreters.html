@@ -1,0 +1,10 @@
+{% if page.lang == 'pt-BR' %}{% assign release = site.data.release_040.pt %}{% assign manual_base = '/manual/' %}{% elsif page.lang == 'es' %}{% assign release = site.data.release_040.es %}{% assign manual_base = '/es/manual/' %}{% else %}{% assign release = site.data.release_040.en %}{% assign manual_base = '/en/manual/' %}{% endif %}
+{% for interpreter in release.interpreters %}
+<h3>{{ release.inter | escape }} {{ interpreter.name | escape }}</h3>
+<ul class="manual-list"><li><span>
+  {{ interpreter.description | escape }}<br>
+  {% capture reference_path %}{{ manual_base }}{{ interpreter.slug }}/{% endcapture %}
+  <a href="{{ reference_path | relative_url }}#interpretador">{{ release.reference | escape }}</a>
+  · <a href="https://github.com/diegopn/{{ interpreter.repo | escape }}">{{ release.repo | escape }}</a>
+</span></li></ul>
+{% endfor %}

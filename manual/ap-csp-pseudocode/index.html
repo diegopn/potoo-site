@@ -21,7 +21,7 @@ body_class: manual-page
     <p class="kicker">Referência educacional · notação de avaliação</p>
     <h1>AP CSP Pseudocode</h1>
     <p class="manual-intro">Notação do College Board para algoritmos e avaliações de AP CSP.</p>
-    <p class="manual-meta manual-publication-meta"><span><b>Edição do manual</b> 1ª edição</span><span><b>Versão-base desta edição</b> 0.2.0</span><span><b>Atualizado</b> 18 de novembro de 2026</span></p>
+    <p class="manual-meta manual-publication-meta"><span><b>Edição do manual</b> 1ª edição</span><span><b>Versão-base desta edição</b> 0.2.0</span><span><b>Atualizado</b> 22 de dezembro de 2026</span></p>
     <p class="manual-meta manual-author-meta"><span><b>Autoria do manual</b> Diego Pereira do Nascimento · <a href="https://orcid.org/0009-0008-6487-9890">ORCID 0009-0008-6487-9890</a></span></p>
   </div></section>
   <div class="manual-body"><div class="wrap manual-layout">
@@ -42,13 +42,14 @@ body_class: manual-page
         <li><a href="#semantica-listas">Semântica de listas e rastreamento</a></li>
         <li><a href="#limites">Vigência e limites</a></li>
         <li><a href="#fontes">Referências</a></li>
+        <li><a href="#interpretador">Interpretador</a></li>
       </ol>
     </aside>
     <article class="manual-content">
       <section id="sobre">
         <p class="kicker">01 · visão geral</p>
         <h2>O que é AP CSP pseudocode</h2>
-<p>AP CSP pseudocode é um conjunto de convenções usadas pelo College Board para apresentar e discutir algoritmos no curso e no exame de AP Computer Science Principles. A notação usa palavras-chave legíveis e símbolos consistentes para tornar as operações compreensíveis sem amarrar o ensino a um compilador específico.</p><p>Trata-se de uma notação de avaliação, não de um ambiente de desenvolvimento ou de uma linguagem executável completa. O objetivo é interpretar a lógica e aplicar conceitos de computação.</p><div class="manual-note" data-potoo-support="0.4.0"><strong>No Potoo IDE 0.4.0:</strong> O IDE executa arquivos <code>.apcsp</code> com o subconjunto implementado da notação do College Board. Os comandos de robô do AP CSP exigem uma grade que não está disponível nesta versão.</div>
+<p>AP CSP pseudocode é um conjunto de convenções usadas pelo College Board para apresentar e discutir algoritmos no curso e no exame de AP Computer Science Principles. A notação usa palavras-chave legíveis e símbolos consistentes para tornar as operações compreensíveis sem amarrar o ensino a um compilador específico.</p><p>Trata-se de uma notação de avaliação, não de um ambiente de desenvolvimento ou de uma linguagem executável completa. O objetivo é interpretar a lógica e aplicar conceitos de computação.</p><div class="manual-note" data-potoo-support="0.4.0"><strong>No Potoo IDE 0.4.0:</strong> O IDE executa arquivos <code>.apcsp</code> com o subconjunto implementado da notação do College Board. O painel Simulador mostra a grade e acompanha os comandos do robô.</div>
       </section>
       <section id="contexto">
         <p class="kicker">02 · contexto curricular</p>
@@ -169,6 +170,7 @@ DISPLAY(answer)</code></pre>
         <h2>Referências</h2>
 <ul><li><a href="https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf">Folha oficial de referência do exame de AP Computer Science Principles (2026)</a>.</li><li><a href="https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf?course=ap-computer-science-principles">Descrição oficial do curso e do exame</a>, com o enquadramento curricular.</li><li><a href="https://apcentral.collegeboard.org/courses/ap-computer-science-principles">Página oficial do curso AP CSP</a>.</li></ul><p>Use a folha fornecida para o ano do seu exame ao resolver questões de avaliação.</p>
       </section>
+      {% include release-interpreter-detail.html slug="ap-csp-pseudocode" %}
     </article>
   </div>
   <section class="wrap manual-cta"><div><h2>Volte ao Manual do Potoo IDE</h2><p>Consulte as demais referências e informações do projeto.</p></div><a class="button" href="{{ page.manual_path | relative_url }}">Abrir o Manual <span aria-hidden="true">↗</span></a></section>
