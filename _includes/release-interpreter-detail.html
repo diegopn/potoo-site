@@ -1,0 +1,11 @@
+{% if page.lang == 'pt-BR' %}{% assign release = site.data.release_040.pt %}{% elsif page.lang == 'es' %}{% assign release = site.data.release_040.es %}{% else %}{% assign release = site.data.release_040.en %}{% endif %}
+{% assign interpreter = release.interpreters | where: 'slug', include.slug | first %}
+<section id="interpretador">
+  <p class="kicker">Potoo IDE 0.4.0</p>
+  <h2>{{ release.inter | escape }} {{ interpreter.name | escape }}</h2>
+  <p>{{ interpreter.description | escape }}</p>
+  <p><a href="https://github.com/diegopn/{{ interpreter.repo | escape }}">{{ release.repo | escape }}</a></p>
+  <h3>{{ release.usage | escape }}</h3>
+  <p><code>.{{ interpreter.ext | escape }}</code></p>
+  <ol>{% for step in release.steps %}<li>{{ step | escape }}</li>{% endfor %}</ol>
+</section>

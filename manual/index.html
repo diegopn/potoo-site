@@ -22,7 +22,7 @@ body_class: manual-page
         <p class="kicker">Guia do produto · em desenvolvimento</p>
         <h1>Manual do Potoo IDE</h1>
         <p class="manual-intro">Guia do Potoo IDE: funções disponíveis e opções que seguem em avaliação.</p>
-        <p class="manual-meta manual-publication-meta"><span><b>Edição do manual</b> 1ª edição</span><span><b>Versão-base desta edição</b> 0.2.0</span><span><b>Atualizado</b> 17 de novembro de 2026</span></p>
+        <p class="manual-meta manual-publication-meta"><span><b>Edição do manual</b> 1ª edição</span><span><b>Versão-base desta edição</b> 0.2.0</span><span><b>Atualizado</b> 22 de dezembro de 2026</span></p>
         <p class="manual-meta manual-author-meta"><span><b>Autoria do manual</b> Diego Pereira do Nascimento · <a href="https://orcid.org/0009-0008-6487-9890">ORCID 0009-0008-6487-9890</a></span></p>
       </div>
     </section>
@@ -60,18 +60,7 @@ body_class: manual-page
           <div class="manual-note planned"><strong>Em desenvolvimento:</strong> a cobertura de comandos e os recursos de apoio à aprendizagem seguem evoluindo.</div>
         </section>
 
-        <section id="fluxo">
-          <p class="kicker">03 · Fluxo de uso</p>
-          <h2>Como criar e executar um algoritmo</h2>
-          <p>O fluxo básico já está disponível no aplicativo:</p>
-          <ol>
-            <li>Criar um projeto e escolher uma linguagem ou variante disponível.</li>
-            <li>Escrever e organizar os passos do algoritmo no editor.</li>
-            <li>Executar o programa e fornecer os dados solicitados.</li>
-            <li>Consultar a saída, os diagnósticos e os recursos de depuração disponíveis.</li>
-          </ol>
-          <p>A cobertura de diagnósticos e depuração varia conforme a linguagem ou variante e continua sendo aprimorada.</p>
-        </section>
+        {% include manual-app-guide.html kicker="Guia de uso" title="Como usar o Potoo IDE" intro="Siga as etapas abaixo. As capturas mostram a interface em português. Selecione uma imagem para vê-la em tamanho original." %}
 
         <section id="linguagens">
           <p class="kicker">04 · Linguagens e pseudolinguagens</p>
@@ -93,7 +82,7 @@ body_class: manual-page
             <li><span><strong>Potigol:</strong> linguagem de programação com sintaxe em português, tipagem estática e inferência. Combina recursos imperativos e funcionais, coleções, casamento de padrões e a biblioteca de jogos Jerimum; a referência detalha esses recursos.<br><a href="{{ '/manual/potigol/' | relative_url }}">Ler a referência de Potigol</a></span></li>
           </ul>
           <h3>Novas opções no Potoo IDE 0.4.0</h3>
-          <div class="manual-note" data-potoo-support="0.4.0"><strong>No Potoo IDE 0.4.0:</strong> Os comandos de robô do AP CSP exigem uma grade que não está disponível nesta versão.</div>
+          <div class="manual-note" data-potoo-support="0.4.0"><strong>No Potoo IDE 0.4.0:</strong> O simulador do robô AP CSP está disponível no painel lateral durante o uso de projetos dessa notação.</div>
           <ul class="manual-list">
             <li><span><strong>PSeInt:</strong> pseudocódigo em espanhol, perfis configuráveis, estruturas, dados, vetores e subprogramas.<br><a href="{{ '/manual/pseint/' | relative_url }}">Ler a referência de PSeInt</a></span></li>
             <li><span><strong>SL:</strong> linguagem educacional para algoritmos, com tipos, registros, vetores, funções e sub-rotinas.<br><a href="{{ '/manual/sl/' | relative_url }}">Ler a referência de SL</a></span></li>
@@ -143,9 +132,10 @@ body_class: manual-page
           <ul class="manual-list">
             <li><span><strong>Potigol:</strong> interpreta o núcleo documentado da linguagem e conecta recursos da biblioteca de jogos Jerimum aos serviços do aplicativo.<br><a href="{{ '/manual/potigol/' | relative_url }}#interpretador">Conhecer o interpretador</a></span></li>
           </ul>
+          {% include release-interpreters.html %}
         </section>
 
-        <section id="recursos"><p class="kicker">06 · Recursos da aplicação</p><h2>O que você pode fazer</h2><ul class="manual-list"><li><span><strong>Editor de algoritmos:</strong> criar e editar arquivos de programa dentro de projetos.</span></li><li><span><strong>Execução:</strong> executar algoritmos, fornecer dados de entrada e consultar a saída.</span></li><li><span><strong>Diagnósticos:</strong> mensagens associadas à origem de problemas no código.</span></li><li><span><strong>Depuração:</strong> acompanhar a execução com os controles disponíveis para cada pseudolinguagem ou linguagem.</span></li></ul><div class="manual-note"><strong>Compatibilidade:</strong> as regras e os recursos variam entre cada variante e pseudolinguagem. Consulte a referência correspondente para conhecer a sintaxe documentada; a cobertura no Potoo IDE continua evoluindo.</div></section>
+        <section id="recursos"><p class="kicker">06 · Recursos da aplicação</p><h2>O que você pode fazer</h2><ul class="manual-list"><li><span><strong>Editor de algoritmos:</strong> criar e editar arquivos de programa dentro de projetos.</span></li><li><span><strong>Execução:</strong> executar algoritmos, fornecer dados de entrada e consultar a saída.</span></li><li><span><strong>Diagnósticos:</strong> mensagens associadas à origem de problemas no código.</span></li><li><span><strong>Depuração:</strong> acompanhar a execução com os controles disponíveis para cada pseudolinguagem ou linguagem.</span></li></ul><div class="manual-note"><strong>Compatibilidade:</strong> as regras e os recursos variam entre cada variante e pseudolinguagem. Consulte a referência correspondente para conhecer a sintaxe documentada; a cobertura no Potoo IDE continua evoluindo.</div>{% include release-language-features.html %}</section>
 
         <section id="desenvolvimento"><p class="kicker">07 · Desenvolvimento</p><h2>Como acompanhar o projeto</h2><p>O Potoo IDE está em desenvolvimento e já oferece execução para Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango, Potigol, PSeInt, SL e pseudocódigo AP CSP. O projeto segue ampliando a cobertura de recursos e o apoio à aprendizagem.</p><p><a href="https://github.com/diegopn/potoo-ide/releases/tag/v0.4.0">Consulte as notas da versão</a>.</p></section>
 

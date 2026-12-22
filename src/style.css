@@ -783,3 +783,11 @@ img, svg { max-width: 100%; }
   #download .download-button-copy strong { font-size: 11px; }
   #download .download-button-copy small { font-size: 9px; }
 }
+
+.manual-app-step { margin: 26px 0 0; }
+.manual-app-step + .manual-app-step { padding-top: 8px; border-top: 1px solid var(--line); }
+.manual-app-step h3 { font-size: 19px; }
+.manual-screenshot { margin: 16px 0 22px; }
+.manual-screenshot a { display: block; border: 1px solid var(--line); }
+.manual-screenshot img { display: block; width: 100%; height: auto; }
+.manual-screenshot figcaption { margin-top: 7px; color: var(--muted); font-size: 12px; line-height: 1.5; }

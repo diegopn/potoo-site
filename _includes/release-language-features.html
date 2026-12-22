@@ -1,0 +1,21 @@
+{% if page.lang == 'pt-BR' %}{% assign release = site.data.release_040.pt %}{% elsif page.lang == 'es' %}{% assign release = site.data.release_040.es %}{% else %}{% assign release = site.data.release_040.en %}{% endif %}
+<div class="manual-language-features">
+  <h3>{{ release.heading | escape }}</h3>
+  <p>{{ release.intro | escape }}</p>
+  <div class="manual-table-wrap" role="region" aria-label="{{ release.heading | escape }}" tabindex="0">
+    <table class="manual-table">
+      <thead><tr>{% for col in release.cols %}<th scope="col">{{ col | escape }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for profile in release.profiles %}
+        <tr>
+          <th scope="row">{{ profile.name | escape }}</th>
+          <td><code>.{{ profile.ext | escape }}</code></td>
+          <td>{% if profile.completion %}{{ release.yes | escape }}{% else %}{{ release.no | escape }}{% endif %}</td>
+          <td>{{ release.yes | escape }}</td><td>{{ release.yes | escape }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p>{{ release.special | escape }}</p>
+</div>
