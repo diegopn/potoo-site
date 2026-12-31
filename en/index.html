@@ -104,13 +104,8 @@ translations:
           <h2>Different ways<br>to learn</h2>
           <p>Potoo IDE brings programming languages and pseudolanguages together in a learning space.</p>
         </div>
-        <div class="language-panels">
-          <article class="language-panel"><span class="language-code">PT</span><h3>Portugol</h3><p>A family of Portuguese pseudolanguages, each with its own rules for writing algorithms.</p><div class="language-evaluation" aria-label="Portugol family variants"><span>Portugol Studio 2.0</span><span>VisuAlg</span><span>G-Portugol</span><span>Mapler</span></div></article>
-          <article class="language-panel"><span class="language-code">CA</span><h3>Calango</h3><p>A Portuguese pseudolanguage for writing algorithms and following execution step by step.</p></article>
-          <article class="language-panel"><span class="language-code">PO</span><h3>Potigol</h3><p>A language with Portuguese syntax, static typing, and type inference.</p><div class="language-evaluation" aria-label="Potigol feature"><span>Jerimum (2D Games)</span></div></article>
-        </div>
+        {% include home-languages.html %}
         <div class="language-evaluation" aria-label="Possibilities under evaluation"><span class="evaluation-label">Under evaluation:</span>
-          <span>PSeInt</span>
           <span>Linotte</span>
           <span>C0</span>
           <span>Égua</span>
@@ -146,9 +141,9 @@ translations:
           <div class="download-copy">
             <p>Version {{ site.potoo_release_version }} is available for Linux.</p>
             <p>Choose the format and architecture that match your computer.</p>
-            {% include download-buttons.html %}
           </div>
         </div>
+        {% include download-buttons.html %}
         <dl class="download-meta">
           <div><dt>Formats</dt><dd>DEB · RPM · Snap</dd></div>
           <div><dt>Platforms</dt><dd>Linux x86_64 · ARM64</dd></div>
