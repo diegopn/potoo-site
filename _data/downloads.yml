@@ -2,12 +2,15 @@ labels:
   pt-BR:
     download: Baixar
     pending: Em preparação
+    snap_store: Acessar Snap Store
   en:
     download: Download
     pending: In preparation
+    snap_store: Visit Snap Store
   es:
     download: Descargar
     pending: En preparación
+    snap_store: Visitar Snap Store
 packages:
   - format: deb
     platform: Linux · DEB
@@ -31,7 +34,7 @@ packages:
       pt-BR: Pacote .rpm para Fedora e distribuições compatíveis.
       en: RPM package for Fedora and compatible distributions.
       es: Paquete .rpm para Fedora y distribuciones compatibles.
-  - format: snap
+  - store_url: https://snapcraft.io/potoo-ide
     platform: Linux · Snap
     icon: snapcraft
     title:
@@ -39,9 +42,9 @@ packages:
       en: Snap
       es: Snap
     description:
-      pt-BR: Pacote Snap para Linux.
-      en: Snap package for Linux.
-      es: Paquete Snap para Linux.
+      pt-BR: Instalação e atualizações pela Snap Store.
+      en: Install and update through the Snap Store.
+      es: Instalación y actualizaciones desde Snap Store.
   - platform: Windows · EXE
     icon: windows
     title:

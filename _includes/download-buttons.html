@@ -20,7 +20,13 @@
         </div>
       </div>
       <p class="download-card-description">{{ package.description[page.lang] | escape }}</p>
-      {% if package.format %}
+      {% if package.store_url %}
+        <div class="download-card-actions">
+          <a class="button download-button download-button--primary" href="{{ package.store_url | escape }}">
+            {{ labels.snap_store | escape }} <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      {% elsif package.format %}
         <div class="download-card-actions">
           {% for architecture in architectures %}
             {% if architecture == 'aarch64' %}
