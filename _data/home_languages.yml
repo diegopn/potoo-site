@@ -1,10 +1,13 @@
 - code: PT
-  name: Portugol
+  title:
+    pt-BR: Família Portugol
+    en: Portugol family
+    es: Familia Portugol
   description:
-    pt-BR: Família de pseudolinguagens em português, com regras próprias para criar algoritmos.
-    en: A family of Portuguese pseudolanguages, each with its own rules for writing algorithms.
-    es: Familia de pseudolenguajes en portugués, con reglas propias para crear algoritmos.
-  variants:
+    pt-BR: Família de pseudolinguagens em português para escrever algoritmos. Cada variante tem regras próprias de sintaxe e recursos de apoio ao aprendizado.
+    en: A family of Portuguese pseudolanguages for writing algorithms. Each variant has its own syntax rules and learning resources.
+    es: Familia de pseudolenguajes en portugués para escribir algoritmos. Cada variante tiene sus propias reglas de sintaxis y recursos de aprendizaje.
+  languages:
     - name: Portugol Studio 2.0
       slug: portugol-studio
     - name: VisuAlg
@@ -13,73 +16,41 @@
       slug: g-portugol
     - name: Mapler
       slug: mapler
-- code: CA
-  name: Calango
-  slug: calango
+- code: LG
+  title:
+    pt-BR: Linguagens
+    en: Languages
+    es: Lenguajes
   description:
-    pt-BR: Pseudolinguagem em português para criar algoritmos e acompanhar sua execução passo a passo.
-    en: A Portuguese pseudolanguage for writing algorithms and following execution step by step.
-    es: Pseudolenguaje en portugués para crear algoritmos y seguir su ejecución paso a paso.
-- code: PO
-  name: Potigol
-  slug: potigol
-  description:
-    pt-BR: Linguagem de sintaxe portuguesa, tipagem estática e inferência de tipos.
-    en: A language with Portuguese syntax, static typing, and type inference.
-    es: Lenguaje con sintaxis portuguesa, tipado estático e inferencia de tipos.
-  variants:
-    - slug: potigol
-      anchor: jerimum
-      label:
-        pt-BR: Jerimum (Jogos 2D)
-        en: Jerimum (2D Games)
-        es: Jerimum (Juegos 2D)
+    pt-BR: Linguagens educacionais para escrever algoritmos com tipos, expressões e estruturas de controle. O Potigol oferece os modelos Classic e Jerimum, com recursos para jogos 2D no Jerimum.
+    en: Educational languages for writing algorithms with types, expressions, and control structures. Potigol offers Classic and Jerimum models, with 2D game features in Jerimum.
+    es: Lenguajes educativos para escribir algoritmos con tipos, expresiones y estructuras de control. Potigol ofrece los modelos Classic y Jerimum, este último con recursos para juegos 2D.
+  languages:
+    - name: Potigol
+      slug: potigol
+    - name: SL/SLE
+      slug: sl
+    - name: LSE
+      slug: lse
 - code: PS
-  name: PSeInt
-  slug: pseint
+  title:
+    pt-BR: Pseudolinguagens e notações
+    en: Pseudolanguages and notations
+    es: Pseudolenguajes y notaciones
   description:
-    pt-BR: Pseudolinguagem em espanhol para estudar algoritmos, vetores e subprogramas.
-    en: A Spanish pseudolanguage for studying algorithms, arrays, and subprograms.
-    es: Pseudolenguaje para estudiar algoritmos, arreglos y subprogramas.
-- code: SL
-  name: SL/SLE
-  slug: sl
-  description:
-    pt-BR: Linguagem educacional para algoritmos com tipos, vetores, matrizes e sub-rotinas.
-    en: An educational language for algorithms with types, arrays, matrices, and subroutines.
-    es: Lenguaje educativo para algoritmos con tipos, vectores, matrices y subrutinas.
-- code: AP
-  name: AP CSP
-  slug: ap-csp-pseudocode
-  description:
-    pt-BR: Notação de pseudocódigo usada no curso e na avaliação de Ciência da Computação do AP CSP.
-    en: The pseudocode notation used in the AP CSP computer science course and exam.
-    es: Notación de pseudocódigo del curso y la evaluación de informática de AP CSP.
-- code: GL
-  name: Glossa
-  slug: glossa
-  description:
-    pt-BR: Notação curricular grega para expressar algoritmos e estruturas de controle.
-    en: A Greek curricular notation for expressing algorithms and control structures.
-    es: Notación curricular griega para expresar algoritmos y estructuras de control.
-- code: CB
-  name: Cambridge
-  slug: cambridge-pseudocode
-  description:
-    pt-BR: Notação de pseudocódigo dos exames Cambridge International 9618 de Ciência da Computação.
-    en: The pseudocode notation used in Cambridge International 9618 Computer Science exams.
-    es: Notación de pseudocódigo de los exámenes Cambridge International 9618 de informática.
-- code: AB
-  name: AlgoBox
-  slug: algobox
-  description:
-    pt-BR: Notação francesa para escrever algoritmos e criar gráficos de pontos e segmentos.
-    en: A French notation for writing algorithms and plotting points and segments.
-    es: Notación francesa para escribir algoritmos y crear gráficos de puntos y segmentos.
-- code: LS
-  name: LSE
-  slug: lse
-  description:
-    pt-BR: Linguagem francesa de ensino de programação, com comandos para escrever e executar algoritmos.
-    en: A French educational programming language with commands for writing and running algorithms.
-    es: Lenguaje francés de enseñanza de programación, con comandos para escribir y ejecutar algoritmos.
+    pt-BR: Formas de representar algoritmos no ensino, com regras e palavras-chave próprias. AP CSP e Cambridge usam notações de pseudocódigo em avaliações de Ciência da Computação.
+    en: Ways to represent algorithms in education, each with its own rules and keywords. AP CSP and Cambridge use pseudocode notations in computer science assessments.
+    es: Formas de representar algoritmos en la enseñanza, con reglas y palabras clave propias. AP CSP y Cambridge usan notaciones de pseudocódigo en evaluaciones de informática.
+  languages:
+    - name: Calango
+      slug: calango
+    - name: PSeInt
+      slug: pseint
+    - name: AP CSP
+      slug: ap-csp-pseudocode
+    - name: Glossa
+      slug: glossa
+    - name: Cambridge
+      slug: cambridge-pseudocode
+    - name: AlgoBox
+      slug: algobox

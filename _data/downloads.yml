@@ -11,7 +11,7 @@ labels:
 packages:
   - format: deb
     platform: Linux · DEB
-    icon: linux
+    icon: debian
     title:
       pt-BR: Ubuntu e Debian
       en: Ubuntu and Debian
@@ -22,7 +22,7 @@ packages:
       es: Paquete .deb para Ubuntu, Debian y derivados.
   - format: rpm
     platform: Linux · RPM
-    icon: linux
+    icon: fedora
     title:
       pt-BR: Fedora e derivados
       en: Fedora and derivatives
@@ -33,7 +33,7 @@ packages:
       es: Paquete .rpm para Fedora y distribuciones compatibles.
   - format: snap
     platform: Linux · Snap
-    icon: linux
+    icon: snapcraft
     title:
       pt-BR: Snap
       en: Snap
