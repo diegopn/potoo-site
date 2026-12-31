@@ -1,0 +1,8 @@
+{% assign hero_shot = site.data.ide_listing.screenshots[0] %}
+{% capture hero_path %}/src/assets/images/ide/{{ hero_shot.file }}{% endcapture %}
+<figure class="ide-hero-screenshot">
+  <a href="{{ hero_path | relative_url }}">
+    <img src="{{ hero_path | relative_url }}" alt="{{ hero_shot.captions[page.lang] | escape }}" width="1920" height="1005" decoding="async">
+  </a>
+  <figcaption>{{ hero_shot.captions[page.lang] | escape }}</figcaption>
+</figure>

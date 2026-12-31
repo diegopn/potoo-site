@@ -11,7 +11,7 @@ pt-BR:
     features: Recursos
     flow: Fluxo
     languages: Linguagens
-    progress: Andamento
+    progress: Capturas
     manual: Manual
   footer:
     home: "Projeto em desenvolvimento · Rust · GTK 4 · Relm4"
@@ -30,7 +30,7 @@ en:
     features: Features
     flow: Workflow
     languages: Languages
-    progress: Progress
+    progress: Screenshots
     manual: Manual
   footer:
     home: "Project in development · Rust · GTK 4 · Relm4"
@@ -49,7 +49,7 @@ es:
     features: Funciones
     flow: Flujo
     languages: Lenguajes
-    progress: Avances
+    progress: Capturas
     manual: Manual
   footer:
     home: "Proyecto en desarrollo · Rust · GTK 4 · Relm4"

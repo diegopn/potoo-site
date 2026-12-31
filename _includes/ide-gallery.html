@@ -1,0 +1,11 @@
+<div class="ide-gallery">
+  {% for shot in site.data.ide_listing.screenshots %}
+    {% capture shot_path %}/src/assets/images/ide/{{ shot.file }}{% endcapture %}
+    <figure>
+      <a href="{{ shot_path | relative_url }}">
+        <img src="{{ shot_path | relative_url }}" alt="{{ shot.captions[page.lang] | escape }}" width="1920" height="1005" loading="lazy" decoding="async">
+      </a>
+      <figcaption>{{ shot.captions[page.lang] | escape }}</figcaption>
+    </figure>
+  {% endfor %}
+</div>

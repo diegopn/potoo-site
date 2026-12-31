@@ -1,0 +1,13 @@
+{% if page.lang == 'pt-BR' %}
+  {% assign manual_base = '/manual/' %}
+{% elsif page.lang == 'es' %}
+  {% assign manual_base = '/es/manual/' %}
+{% else %}
+  {% assign manual_base = '/en/manual/' %}
+{% endif %}
+<ul class="ide-profile-list">
+  {% for profile in site.data.ide_profiles %}
+    {% capture profile_path %}{{ manual_base }}{{ profile.slug }}/{% endcapture %}
+    <li><a href="{{ profile_path | relative_url }}"><strong>{{ profile.name | escape }}</strong><code>.{{ profile.extension | escape }}</code></a></li>
+  {% endfor %}
+</ul>

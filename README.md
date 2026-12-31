@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://diegopn.github.io/potoo-site/">Site</a> ·
   <a href="https://diegopn.github.io/potoo-site/manual/">Manual</a> ·
-  <a href="https://github.com/diegopn/potoo-ide/releases/latest">Download</a> ·
+  <a href="https://diegopn.github.io/potoo-site/#download">Download</a> ·
   <a href="https://github.com/diegopn/potoo-ide">Potoo IDE</a>
 </p>
 
@@ -52,6 +52,17 @@ jekyll serve
 ```
 
 Abra [http://localhost:4000/potoo-site/](http://localhost:4000/potoo-site/). Ao atualizar um manual, confira a página e seus links nos três idiomas.
+
+## Atualizar a versão da IDE
+
+Use uma cópia do repositório da IDE no marcador da versão publicada. O comando sincroniza as descrições e capturas das lojas e a versão exibida no site.
+
+```sh
+python3 scripts/sync-ide-listing.py /caminho/para/potoo-ide
+python3 scripts/sync-ide-listing.py /caminho/para/potoo-ide --check
+```
+
+Confira os links dos pacotes, o estado das lojas e a lista de perfis antes de publicar. A tabela do manual e os textos sobre plataformas são mantidos no site.
 
 ## Publicação
 

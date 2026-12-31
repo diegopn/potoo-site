@@ -4,9 +4,9 @@ lang: "en"
 page_kind: "manual"
 permalink: "/en/manual/"
 title: "Potoo IDE manual"
-description: "Potoo IDE manual: languages, interpreters, and execution limits in version 0.4.0."
+description: "Potoo IDE manual: languages, interpreters, and execution limits in version 0.5.0."
 og_title: "Potoo IDE manual"
-og_description: "Potoo IDE manual: languages, interpreters, and execution limits in version 0.4.0."
+og_description: "Potoo IDE manual: languages, interpreters, and execution limits in version 0.5.0."
 og_type: "article"
 home_path: "/en/"
 manual_path: "/en/manual/"
@@ -56,7 +56,7 @@ body_class: manual-page
         <section id="estado">
           <p class="kicker">02 · Current status</p>
           <h2>What is available</h2>
-          <p>Potoo IDE lets you create and edit projects and run algorithms in Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango, Potigol, PSeInt, SL, and AP CSP pseudocode. Portugol Studio 2.0, VisuAlg, G-Portugol, and Mapler are Portugol family variants; Calango is a pseudolanguage, and Potigol is a programming language. Feature coverage continues to evolve.</p>
+          <p>Potoo IDE lets you create and edit projects and run algorithms in 13 profiles. Explore the language and notation list below to learn about each option.</p>
           <div class="manual-note planned"><strong>In development:</strong> command coverage and learning support continue to evolve.</div>
         </section>
 
@@ -81,22 +81,19 @@ body_class: manual-page
           <ul class="manual-list">
             <li><span><strong>Potigol:</strong> a programming language with Portuguese syntax, static typing, and inference. It combines imperative and functional features, collections, pattern matching, and the Jerimum game library; its reference details these features.<br><a href="{{ '/en/manual/potigol/' | relative_url }}">Read the Potigol reference</a></span></li>
           </ul>
-          <h3>New options in Potoo IDE 0.4.0</h3>
-          <div class="manual-note" data-potoo-support="0.4.0"><strong>In Potoo IDE 0.4.0:</strong> The AP CSP robot simulator is available in the side panel for projects using this notation.</div>
+          <h3>Other available profiles</h3>
+          <div class="manual-note" data-potoo-support="0.5.0">The profiles below support execution and debugging in the IDE. The AP CSP robot simulator appears in the side panel.</div>
           <ul class="manual-list">
             <li><span><strong>PSeInt:</strong> Spanish pseudocode, configurable profiles, data, control flow, arrays, and subprograms.<br><a href="{{ '/en/manual/pseint/' | relative_url }}">Read the PSeInt reference</a></span></li>
             <li><span><strong>SL:</strong> an educational algorithm language with types, records, arrays, functions, and procedures.<br><a href="{{ '/en/manual/sl/' | relative_url }}">Read the SL reference</a></span></li>
             <li><span><strong>AP CSP pseudocode:</strong> College Board notation for teaching and assessment, not a complete programming language.<br><a href="{{ '/en/manual/ap-csp-pseudocode/' | relative_url }}">Read the AP CSP pseudocode reference</a></span></li>
-          </ul>
-          <h3>Other options under evaluation</h3>
-          <p>This list covers languages, educational environments, and pseudocode notations still under evaluation. Each reference describes its original project; listing it or documenting it does not mean Potoo IDE supports it.</p>
-          <h4>Pseudolanguages and algorithm notations</h4>
-          <ul class="manual-list">
+                      <li><span><strong>Glossa (ΓΛΩΣΣΑ):</strong> Greek teaching notation described in curriculum material; it has no single official software package.<br><a href="{{ '/en/manual/glossa/' | relative_url }}">Read the Glossa reference</a></span></li>
+            <li><span><strong>Cambridge pseudocode:</strong> algorithm notation for Computer Science exams, with guides tied to exam years.<br><a href="{{ '/en/manual/cambridge-pseudocode/' | relative_url }}">Read the Cambridge pseudocode reference</a></span></li>
             <li><span><strong>AlgoBox:</strong> a French algorithm environment with structured blocks and a text editor.<br><a href="{{ '/en/manual/algobox/' | relative_url }}">Read the AlgoBox reference</a></span></li>
             <li><span><strong>LSE:</strong> a historical French language created to teach programming.<br><a href="{{ '/en/manual/lse/' | relative_url }}">Read the historical LSE reference</a></span></li>
-            <li><span><strong>Glossa (ΓΛΩΣΣΑ):</strong> Greek teaching notation described in curriculum material; it has no single official software package.<br><a href="{{ '/en/manual/glossa/' | relative_url }}">Read the Glossa reference</a></span></li>
-            <li><span><strong>Cambridge pseudocode:</strong> algorithm notation for Computer Science exams, with guides tied to exam years.<br><a href="{{ '/en/manual/cambridge-pseudocode/' | relative_url }}">Read the Cambridge pseudocode reference</a></span></li>
-          </ul>
+</ul>
+          <h3>Other options under evaluation</h3>
+          <p>This list covers languages, educational environments, and pseudocode notations still under evaluation. Each reference describes its original project; listing it or documenting it does not mean Potoo IDE supports it.</p>
           <h4>Programming languages and educational environments</h4>
           <ul class="manual-list">
             <li><span><strong>Linotte:</strong> a French language with actors, collections, conditions, functions, and graphical events.<br><a href="{{ '/en/manual/linotte/' | relative_url }}">Read the Linotte reference</a></span></li>
@@ -135,13 +132,15 @@ body_class: manual-page
           {% include release-interpreters.html %}
         </section>
 
-        <section id="recursos"><p class="kicker">06 · App features</p><h2>What you can do</h2><ul class="manual-list"><li><span><strong>Algorithm editor:</strong> create and edit program files within projects.</span></li><li><span><strong>Execution:</strong> run algorithms, provide input, and review the output.</span></li><li><span><strong>Diagnostics:</strong> messages associated with the source of code issues.</span></li><li><span><strong>Debugging:</strong> follow execution with the controls available for each pseudolanguage or language.</span></li></ul><div class="manual-note"><strong>Compatibility:</strong> rules and features vary across the variants and pseudolanguages. Consult the corresponding reference for documented syntax; feature coverage in Potoo IDE continues to evolve.</div>{% include release-language-features.html %}</section>
+        <section id="recursos"><p class="kicker">06 · App features</p><h2>What you can do</h2><ul class="manual-list"><li><span><strong>Algorithm editor:</strong> create and edit program files within projects.</span></li><li><span><strong>Execution:</strong> run algorithms, provide input, and review the output.</span></li><li><span><strong>Diagnostics:</strong> messages associated with the source of code issues.</span></li><li><span><strong>Debugging:</strong> follow execution with the controls available for each pseudolanguage or language.</span></li></ul><div class="manual-note"><strong>Compatibility:</strong> rules and features vary across the variants and pseudolanguages. Consult the corresponding reference for documented syntax; feature coverage in Potoo IDE continues to evolve.</div>{% include release-language-features.html %}
+          {% include release-language-features.html %}
+        </section>
 
-        <section id="desenvolvimento"><p class="kicker">07 · Development</p><h2>How to follow the project</h2><p>Potoo IDE is still in development and already runs Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango, Potigol, PSeInt, SL, and AP CSP pseudocode. The project continues to expand feature coverage and learning support.</p><p><a href="https://github.com/diegopn/potoo-ide/releases/tag/v0.4.0">Read the release notes</a>.</p></section>
+        <section id="desenvolvimento"><p class="kicker">07 · Development</p><h2>How to follow the project</h2><p>The project continues to expand compatibility and learning features.</p><p><a href="https://github.com/diegopn/potoo-ide/releases/tag/v0.4.0">Read the release notes</a>.</p></section>
 
         <section id="ficha"><p class="kicker">08 · Project information</p><h2>Potoo IDE at a glance</h2><dl class="manual-facts"><div><dt>Type</dt><dd>Desktop IDE for learning logic</dd></div><div><dt>Audience</dt><dd>Students and teachers</dd></div><div><dt>Available options</dt><dd>Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango, Potigol, PSeInt, SL, and AP CSP pseudocode</dd></div><div><dt>Future options under evaluation</dt><dd>AlgoBox, LSE, Glossa, Cambridge pseudocode, Linotte, C0, Égua, Logic Basic, Kalimat, Jeem, Karel the Robot, Robot Karol, Kumir, and Hedy</dd></div><div><dt>Foundation technologies</dt><dd>Rust · GTK 4 · Relm4</dd></div><div><dt>License</dt><dd><a href="https://github.com/diegopn/potoo-ide/blob/main/LICENSE">GNU GPL v3 or later (GPL-3.0-or-later)</a></dd></div></dl></section>
 
-        <section class="faq" id="perguntas"><p class="kicker">09 · FAQ</p><h2>Common questions</h2><details><summary>Can I write programs in Potoo IDE yet?</summary><p>Yes. You can create and edit projects and run algorithms in Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango, Potigol, PSeInt, SL, and AP CSP pseudocode. Feature coverage continues to evolve.</p></details><details><summary>Which languages and pseudolanguages does the app run?</summary><p>Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango, Potigol, PSeInt, SL, and AP CSP pseudocode. AlgoBox, LSE, Glossa, Cambridge pseudocode, Linotte, C0 (Simplified C), Égua, Logic Basic, Kalimat, Jeem, Karel the Robot, Robot Karol, Kumir, and Hedy remain under evaluation; this does not mean Potoo IDE can run them.</p></details><details><summary>Where can I find release information?</summary><p><a href="https://github.com/diegopn/potoo-ide/releases/tag/v0.4.0">Read the release notes</a>.</p></details></section>
+        <section class="faq" id="perguntas"><p class="kicker">09 · FAQ</p><h2>Common questions</h2><details><summary>Can I write programs in Potoo IDE yet?</summary><p>Yes. You can create and edit projects, run algorithms and follow the debugger in all 13 available profiles.</p></details><details><summary>Which languages and pseudolanguages does the app run?</summary><p>The app runs Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango, Potigol, PSeInt, SL/SLE, AP CSP, Glossa, Cambridge, AlgoBox and LSE. Other references describe options under evaluation.</p></details><details><summary>Where can I find release information?</summary><p><a href="https://github.com/diegopn/potoo-ide/releases/tag/v0.4.0">Read the release notes</a>.</p></details></section>
       </article>
     </div>
 
