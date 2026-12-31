@@ -1,0 +1,17 @@
+{% assign policy = site.data.privacy[page.lang] %}
+<main id="conteudo">
+  <section class="manual-hero" id="inicio">
+    <div class="wrap"><h1>{{ policy.title | escape }}</h1><p class="manual-intro">{{ policy.intro | escape }}</p></div>
+  </section>
+  <div class="wrap manual-body">
+    <article class="manual-content">
+      <section><h2>{{ policy.local_title | escape }}</h2><p>{{ policy.local | escape }}</p></section>
+      <section><h2>{{ policy.network_title | escape }}</h2><p>{{ policy.network | escape }}</p></section>
+      <section><h2>{{ policy.control_title | escape }}</h2><p>{{ policy.control | escape }}</p></section>
+      <section>
+        <h2>{{ policy.website_title | escape }}</h2><p>{{ policy.website | escape }}</p>
+        <p><a href="https://policies.google.com/privacy">{{ policy.google | escape }}</a> · <a href="https://diegopn.github.io/#contato">{{ policy.contact | escape }}</a></p>
+      </section>
+    </article>
+  </div>
+</main>
