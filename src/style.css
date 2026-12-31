@@ -444,7 +444,7 @@ img, svg { max-width: 100%; }
 }
 .language-group + .language-group { padding-left: clamp(16px, 2vw, 28px); border-left: 1px solid var(--line); }
 .language-group:last-child { padding-right: 0; }
-.language-group-content { display: flex; flex: 1; flex-direction: column; width: 100%; }
+.language-group-content { width: 100%; }
 .language-group-code {
   display: grid;
   width: 48px;
@@ -460,19 +460,19 @@ img, svg { max-width: 100%; }
 .language-group-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: auto 0 0;
-  padding: 16px 0 0;
+  gap: 6px;
+  margin: 16px 0 0;
+  padding: 0;
   list-style: none;
 }
 .language-group-links a {
   display: inline-flex;
   align-items: center;
-  min-height: 38px;
-  padding: 7px 12px;
+  min-height: 36px;
+  padding: 7px 9px;
   border: 1px solid var(--line);
   color: var(--ink);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 780;
   text-decoration: none;
 }
@@ -814,7 +814,18 @@ img, svg { max-width: 100%; }
   #download .download-layout { grid-template-columns: 1fr; gap: 28px; }
   #download .download-copy { max-width: 760px; }
 }
-@media (max-width: 850px) {
+@media (min-width: 1001px) {
+  .language-group p { min-height: 4.8em; }
+}
+@media (min-width: 1001px) and (max-width: 1259px) {
+  .language-groups { grid-template-columns: 1.12fr .94fr .94fr; }
+  .language-group:first-child .language-group-links { gap: 4px; }
+  .language-group:first-child .language-group-links a { padding-inline: 5px; }
+}
+@media (min-width: 1001px) and (max-width: 1050px) {
+  .language-group p { font-size: 15px; }
+}
+@media (max-width: 1000px) {
   .language-groups { grid-template-columns: 1fr; }
   .language-group {
     display: grid;
@@ -824,8 +835,6 @@ img, svg { max-width: 100%; }
     padding: 25px 0;
   }
   .language-group + .language-group { padding-left: 0; border-top: 1px solid var(--line); border-left: 0; }
-  .language-group-content { display: block; }
-  .language-group-links { margin-top: 16px; padding: 0; }
 }
 @media (max-width: 600px) {
   .language-group { grid-template-columns: 36px minmax(0, 1fr); gap: 12px; }

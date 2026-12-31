@@ -4,9 +4,9 @@
     en: Portugol family
     es: Familia Portugol
   description:
-    pt-BR: Família de pseudolinguagens em português para escrever algoritmos. Cada variante tem regras próprias de sintaxe e recursos de apoio ao aprendizado.
-    en: A family of Portuguese pseudolanguages for writing algorithms. Each variant has its own syntax rules and learning resources.
-    es: Familia de pseudolenguajes en portugués para escribir algoritmos. Cada variante tiene sus propias reglas de sintaxis y recursos de aprendizaje.
+    pt-BR: Pseudolinguagens em português para criar algoritmos. Cada variante tem sua sintaxe e seus recursos.
+    en: Portuguese pseudolanguages for writing algorithms. Each variant has its own syntax rules.
+    es: Pseudolenguajes en portugués para escribir algoritmos. Cada variante tiene sus propias reglas de sintaxis.
   languages:
     - name: Portugol Studio 2.0
       slug: portugol-studio
@@ -22,9 +22,9 @@
     en: Languages
     es: Lenguajes
   description:
-    pt-BR: Linguagens educacionais para escrever algoritmos com tipos, expressões e estruturas de controle. O Potigol oferece os modelos Classic e Jerimum, com recursos para jogos 2D no Jerimum.
-    en: Educational languages for writing algorithms with types, expressions, and control structures. Potigol offers Classic and Jerimum models, with 2D game features in Jerimum.
-    es: Lenguajes educativos para escribir algoritmos con tipos, expresiones y estructuras de control. Potigol ofrece los modelos Classic y Jerimum, este último con recursos para juegos 2D.
+    pt-BR: Linguagens para criar algoritmos. Potigol tem Classic e Jerimum, este com suporte a jogos 2D.
+    en: Languages for writing algorithms. Potigol has Classic and Jerimum, with 2D tools in Jerimum.
+    es: Lenguajes para crear algoritmos. Potigol tiene Classic y Jerimum, este con recursos para juegos 2D.
   languages:
     - name: Potigol
       slug: potigol
@@ -38,9 +38,9 @@
     en: Pseudolanguages and notations
     es: Pseudolenguajes y notaciones
   description:
-    pt-BR: Formas de representar algoritmos no ensino, com regras e palavras-chave próprias. AP CSP e Cambridge usam notações de pseudocódigo em avaliações de Ciência da Computação.
-    en: Ways to represent algorithms in education, each with its own rules and keywords. AP CSP and Cambridge use pseudocode notations in computer science assessments.
-    es: Formas de representar algoritmos en la enseñanza, con reglas y palabras clave propias. AP CSP y Cambridge usan notaciones de pseudocódigo en evaluaciones de informática.
+    pt-BR: Pseudolinguagens para ensinar algoritmos. AP CSP e Cambridge usam pseudocódigo em provas.
+    en: Pseudolanguages for teaching algorithms. AP CSP and Cambridge use pseudocode in assessments.
+    es: Pseudolenguajes para enseñar algoritmos. AP CSP y Cambridge usan pseudocódigo en evaluaciones.
   languages:
     - name: Calango
       slug: calango
