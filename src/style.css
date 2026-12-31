@@ -428,15 +428,23 @@ img, svg { max-width: 100%; }
 .planned-note { display: flex; align-items: flex-start; gap: 12px; max-width: 760px; margin-top: 25px; padding: 13px 16px; border-left: 3px solid var(--sea); background: var(--surface); color: var(--ink-soft); font-size: 12px; }
 .planned-note strong { color: var(--ink); }
 
-.language-groups { border-bottom: 1px solid var(--line); }
-.language-group {
+.language-groups {
   display: grid;
-  grid-template-columns: 48px minmax(0, 1fr);
-  align-items: start;
-  gap: 20px;
-  padding: 25px 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
+.language-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+  padding: 25px clamp(16px, 2vw, 28px) 25px 0;
+}
+.language-group + .language-group { padding-left: clamp(16px, 2vw, 28px); border-left: 1px solid var(--line); }
+.language-group:last-child { padding-right: 0; }
+.language-group-content { display: flex; flex: 1; flex-direction: column; width: 100%; }
 .language-group-code {
   display: grid;
   width: 48px;
@@ -453,8 +461,8 @@ img, svg { max-width: 100%; }
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 16px 0 0;
-  padding: 0;
+  margin: auto 0 0;
+  padding: 16px 0 0;
   list-style: none;
 }
 .language-group-links a {
@@ -805,6 +813,19 @@ img, svg { max-width: 100%; }
 @media (max-width: 950px) {
   #download .download-layout { grid-template-columns: 1fr; gap: 28px; }
   #download .download-copy { max-width: 760px; }
+}
+@media (max-width: 850px) {
+  .language-groups { grid-template-columns: 1fr; }
+  .language-group {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+    padding: 25px 0;
+  }
+  .language-group + .language-group { padding-left: 0; border-top: 1px solid var(--line); border-left: 0; }
+  .language-group-content { display: block; }
+  .language-group-links { margin-top: 16px; padding: 0; }
 }
 @media (max-width: 600px) {
   .language-group { grid-template-columns: 36px minmax(0, 1fr); gap: 12px; }
