@@ -1,0 +1,39 @@
+pt-BR:
+  title: Política de privacidade
+  intro: Esta política descreve o tratamento de dados no aplicativo Potoo IDE.
+  local_title: Dados no dispositivo
+  local: A IDE salva os arquivos de projeto nos locais escolhidos pelo usuário. Também guarda preferências e caminhos de projetos recentes nas pastas de dados da conta do sistema operacional. Os programas podem receber dados e gravar arquivos conforme os recursos que usam.
+  network_title: Rede e serviços externos
+  network: A IDE não exige uma conta Potoo e o projeto não opera um serviço que envie automaticamente seus arquivos ou entradas a um servidor Potoo. Um programa executado na IDE pode fazer solicitações de rede e enviar dados ao destino escolhido pelo código. Revise o programa antes de executá-lo. Links externos abrem serviços de terceiros, sujeitos às políticas deles.
+  control_title: Controle dos dados
+  control: Os arquivos locais seguem as permissões do sistema operacional. A IDE não criptografa os arquivos de projeto. Você pode remover arquivos e preferências usando as ferramentas do sistema. Cópias de segurança ou serviços de sincronização configurados por você podem manter outras cópias.
+  website_title: Site e contato
+  website: O site do projeto usa o Google Analytics para medir o uso das páginas. Consulte a política do Google para saber como o serviço trata os dados. Para dúvidas sobre privacidade, solicite um canal privado pela página de contato. Evite publicar dados pessoais em issues.
+  google: Política de privacidade do Google
+  contact: Página de contato
+en:
+  title: Privacy policy
+  intro: This policy describes how the Potoo IDE desktop application handles data.
+  local_title: Data on your device
+  local: The IDE saves project files where you choose. It also stores preferences and recent project paths in your operating system's user data folders. Programs can receive input and write files through the features they use.
+  network_title: Network and external services
+  network: The IDE does not require a Potoo account. The project does not operate a service that automatically uploads your files or input to a Potoo server. A program run in the IDE can make network requests and send data to the destination chosen by its code. Review the program before running it. External links open third-party services governed by their own policies.
+  control_title: Your controls
+  control: Local files are subject to operating system permissions. The IDE does not encrypt project files. You can remove files and preferences using your system's tools. Backups and synchronization services you configure may retain other copies.
+  website_title: Website and contact
+  website: The project website uses Google Analytics to measure page usage. See Google's policy for how that service handles data. For privacy questions, request a private channel through the contact page. Avoid posting personal information in public issues.
+  google: Google privacy policy
+  contact: Contact page
+es:
+  title: Política de privacidad
+  intro: Esta política describe cómo trata los datos la aplicación de escritorio Potoo IDE.
+  local_title: Datos en el dispositivo
+  local: La IDE guarda los archivos del proyecto donde elijas. También guarda preferencias y rutas de proyectos recientes en las carpetas de datos de tu cuenta del sistema operativo. Los programas pueden recibir datos y escribir archivos mediante las funciones que utilicen.
+  network_title: Red y servicios externos
+  network: La IDE no requiere una cuenta de Potoo. El proyecto no opera un servicio que envíe automáticamente tus archivos o entradas a un servidor de Potoo. Un programa ejecutado en la IDE puede hacer solicitudes de red y enviar datos al destino elegido por su código. Revisa el programa antes de ejecutarlo. Los enlaces externos abren servicios de terceros sujetos a sus propias políticas.
+  control_title: Control de los datos
+  control: Los archivos locales están sujetos a los permisos del sistema operativo. La IDE no cifra los archivos del proyecto. Puedes eliminar archivos y preferencias con las herramientas del sistema. Las copias de seguridad y los servicios de sincronización que configures pueden conservar otras copias.
+  website_title: Sitio web y contacto
+  website: El sitio del proyecto usa Google Analytics para medir el uso de las páginas. Consulta la política de Google para saber cómo trata los datos ese servicio. Para preguntas sobre privacidad, solicita un canal privado mediante la página de contacto. Evita publicar datos personales en incidencias públicas.
+  google: Política de privacidad de Google
+  contact: Página de contacto
