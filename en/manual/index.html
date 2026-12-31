@@ -35,6 +35,7 @@ body_class: manual-page
           <li><a href="#sobre">What is Potoo IDE?</a></li>
           <li><a href="#estado">Current status</a></li>
           <li><a href="#fluxo">Using the app</a></li>
+          <li><a href="#sinais-apos-operadores">Signs after binary operators</a></li>
           <li><a href="#linguagens">Languages and pseudolanguages</a></li>
           <li><a href="#interpretadores">Interpreters</a></li>
           <li><a href="#recursos">App features</a></li>
@@ -61,6 +62,11 @@ body_class: manual-page
         </section>
 
         {% include manual-app-guide.html kicker="Using the app" title="How to use Potoo IDE" intro="Follow the steps below. Screenshots show the Portuguese interface. Select an image to view it at its original size." %}
+
+        <section id="sinais-apos-operadores">
+          <h2>Signs after binary operators</h2>
+          <p>In every Potoo language and pseudolanguage, put a signed operand in parentheses immediately after a binary operator. For example, write <code>3 + (-2)</code>. A signed value at the start of an expression, such as in <code>x = -2</code>, remains valid where the language permits it. If the notation does not support grouping with parentheses, use a variable for the signed value. Where the original reference accepts the form without parentheses, this is a Potoo rule.</p>
+        </section>
 
         <section id="linguagens">
           <p class="kicker">04 · Languages and pseudolanguages</p>
@@ -114,6 +120,7 @@ body_class: manual-page
           <p class="kicker">05 · Interpreters</p>
           <h2>A dedicated interpreter for each available option</h2>
           <p>Each option that Potoo IDE runs has an interpreter maintained in its own repository. The list separates Portugol family dialects from the other available options.</p>
+          <p>Each language interpreter defines the syntax, commands, functions, and program behavior. Running and debugging use the same interpreter. The IDE presents results and provides input, output, and visual services. If a form is rejected, consult the diagnostic and the guidance in Learn and Debug to find the correct form.</p>
           <h3>Dialects of the Portugol family</h3>
           <ul class="manual-list">
             <li><span><strong>Portugol Studio 2.0:</strong> runs programs, functions, and libraries, with file services and interactive features provided by the app.<br><a href="{{ '/en/manual/portugol-studio/' | relative_url }}#interpretador">Learn about the interpreter</a></span></li>

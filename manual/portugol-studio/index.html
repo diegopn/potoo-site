@@ -91,7 +91,7 @@ cadeia mensagem = "Olá"
 caracter inicial = 'A'
 real media = 7.5
 logico aprovado = verdadeiro</code></pre>
-        </section>
+        <p>Escapes Unicode com quatro dígitos, como <code>\uD800</code>, são aceitos em cadeias e caracteres. O Potoo preserva uma unidade UTF-16 isolada, embora ela não forme um caractere Unicode completo. Um par válido, como <code>\uD83D\uDE00</code>, representa um único caractere suplementar. A saída UTF-8 padrão substitui unidades isoladas por <code>�</code>; hospedeiros com saída UTF-16 podem preservá-las. A gramática oficial aceita os escapes, mas a execução de uma unidade isolada no ambiente original ainda não foi confirmada.</p></section>
 
         <section id="tipos">
           <p class="kicker">04 · Dados</p>

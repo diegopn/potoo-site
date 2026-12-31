@@ -90,7 +90,8 @@ aprobado &lt;- Verdadero</code></pre>
 resto &lt;- numero MOD 2
 es_par &lt;- resto = 0
 raiz &lt;- RC(numero)</code></pre>
-      </section>
+      <p>O perfil padrão do PSeInt rejeita literais em notação científica, como <code>1e2</code> e <code>1e-2</code>. Escreva <code>100</code> e <code>0.01</code> ou use uma potência, como <code>10^2</code>. A função <code>ConvertirANumero</code> também rejeita expoentes no texto recebido.</p>
+      <div class="manual-note">Na referência PSeInt 20220506, o perfil padrão rejeita <code>3+-2</code> e aceita <code>3+(-2)</code>. O Potoo aplica a exigência de parênteses após operadores binários a todas as linguagens e pseudolinguagens.</div></section>
       <section id="entrada-saida"><p class="kicker">05 · Interação</p><h2>Entrada e saída</h2>
         <p><code>Leer</code> recebe um ou mais valores e os atribui às variáveis indicadas. <code>Escribir</code> mostra os valores de uma ou mais expressões. Alguns perfis incluem uma forma de escrita sem quebra de linha, como <code>Escribir Sin Saltar</code>.</p>
         <pre class="manual-code"><code>Escribir "Digite dois números:"
