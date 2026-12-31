@@ -59,7 +59,8 @@ aprobado &lt;- Verdadero</code></pre><p>Names start with a letter, may continue 
 resto &lt;- numero MOD 2
 es_par &lt;- resto = 0
 raiz &lt;- RC(numero)</code></pre>
-    </section>
+    <p>The default PSeInt profile rejects scientific-notation literals such as <code>1e2</code> and <code>1e-2</code>. Write <code>100</code> and <code>0.01</code>, or use a power such as <code>10^2</code>. <code>ConvertirANumero</code> also rejects exponents in its input text.</p>
+      <div class="manual-note">In the PSeInt 20220506 reference, the default profile rejects <code>3+-2</code> and accepts <code>3+(-2)</code>. Potoo applies the parentheses requirement after binary operators to every language and pseudolanguage.</div></section>
     <section id="entrada-saida"><p class="kicker">05 · Interaction</p><h2>Input and output</h2><p><code>Leer</code> receives one or more values and assigns them to the listed variables. <code>Escribir</code> displays one or more expressions. Some profiles include output without a line break, such as <code>Escribir Sin Saltar</code>.</p><pre class="manual-code"><code>Escribir "Enter two numbers:"
 Leer a, b
 suma &lt;- a + b

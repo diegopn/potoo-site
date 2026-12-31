@@ -3,13 +3,11 @@ layout: default
 lang: "es"
 page_kind: "home"
 permalink: "/es/"
-title: "Potoo IDE — IDE de programación y pseudocódigo"
-description: "IDE de programación y pseudocódigo para aprender algoritmos. Una IDE de escritorio para que estudiantes y docentes escriban, ejecuten y sigan algoritmos con distintos lenguajes y notaciones."
-og_title: "Potoo IDE — IDE de programación y pseudocódigo"
-og_description: "IDE de programación y pseudocódigo para aprender algoritmos. Una IDE de escritorio para que estudiantes y docentes escriban, ejecuten y sigan algoritmos con distintos lenguajes y notaciones."
+title: "Potoo IDE — aprende lógica, una línea a la vez"
+description: "Potoo IDE es una IDE de escritorio en desarrollo que ya ejecuta cuatro variantes de la familia Portugol, el pseudolenguaje Calango y el lenguaje de programación Potigol."
+og_title: "Potoo IDE — aprende lógica, una línea a la vez"
+og_description: "IDE de escritorio en desarrollo con cuatro variantes de la familia Portugol, el pseudolenguaje Calango y el lenguaje de programación Potigol."
 og_type: "website"
-image: "/src/assets/images/ide/welcome.png"
-image_alt: "Pantalla inicial de Potoo IDE"
 home_path: "/es/"
 manual_path: "/es/manual/"
 translations:
@@ -18,21 +16,32 @@ translations:
   en: "/en/"
 ---
 <main id="conteudo">
-    {% assign ide = site.data.ide_listing[page.lang] %}
-    {% assign ui = site.data.ide_site[page.lang] %}
     <section class="hero" id="inicio">
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Una IDE para aprender lógica</p>
-          <h1>Potoo IDE</h1>
-          <p class="hero-lead">{{ ide.summary | escape }}</p>
+          <h1>Tu primera idea se convierte en algoritmo</h1>
+          <p class="hero-lead">Potoo IDE es una IDE de escritorio en desarrollo para aprender lógica de programación.</p>
           <div class="hero-actions">
             <a class="button" href="#download">Descargar ahora <span aria-hidden="true">↓</span></a>
             <a class="button secondary" href="{{ page.manual_path | relative_url }}">Lee el manual <span aria-hidden="true">↗</span></a>
           </div>
           <p class="hero-status"><span class="status-dot" aria-hidden="true"></span>Versión {{ site.potoo_release_version }}</p>
         </div>
-        {% include ide-hero.html %}
+        <div>
+          <div class="hero-stage">
+            <img class="hero-illustration" src="{{ '/src/assets/images/logic-learning.svg?v=1' | relative_url }}" alt="Ilustración de pseudocódigo y diagrama de flujo para aprender lógica">
+            <div class="code-card" aria-label="Ejemplo ilustrativo de pseudocódigo, no ejecutable">
+              <div class="code-card-head"><span>primer_paso</span><span>pseudocódigo</span></div>
+              <pre><span class="code-key">algoritmo</span> "hola"
+<span class="code-key">inicio</span>
+  escribir(<span class="code-text">"¡Hola, mundo!"</span>)
+<span class="code-key">fin</span></pre>
+            </div>
+            <div class="concept-card"><strong>Editor de algoritmos</strong><small>Escribe y ejecuta pseudocódigo en Potoo IDE.</small></div>
+          </div>
+          <p class="concept-caption">Ilustración y sintaxis conceptuales; no son una captura de la aplicación.</p>
+        </div>
       </div>
     </section>
 
@@ -40,20 +49,29 @@ translations:
       <div class="wrap">
         <div class="split-heading">
           <div><p class="kicker">01 · La propuesta</p><h2>Un comienzo más claro para la lógica</h2></div>
-          <p>{{ ui.about }}</p>
+          <p>Potoo IDE ya permite experimentar con algoritmos mediante variantes de la familia Portugol, el pseudolenguaje Calango y el lenguaje de programación Potigol. El proyecto busca hacer más claro este proceso para estudiantes y docentes, reuniendo la escritura y los resultados en una interfaz de escritorio.</p>
         </div>
         <div class="fact-strip">
           <article><small>Para quién</small><strong>Estudiantes y docentes</strong><p>Un espacio de apoyo para aprender y enseñar los fundamentos de la programación.</p></article>
           <article><small>Enfoque</small><strong>Lógica antes que sintaxis</strong><p>Los pseudolenguajes ayudan a centrar la atención en los pasos del algoritmo.</p></article>
-          <article><small>Formato</small><strong>Aplicación de escritorio</strong><p>{{ ui.format }}</p></article>
+          <article><small>Formato</small><strong>Aplicación de escritorio</strong><p>Una IDE nativa prevista para Linux, Windows y macOS.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section soft" id="recursos">
-      <div class="wrap">
-        <div class="section-heading"><p class="kicker">02 · {{ ui.features }}</p><h2>{{ ui.features }}</h2></div>
-        <div class="ide-description">{{ ide.description | markdownify }}</div>
+      <div class="wrap feature-layout">
+        <div class="feature-intro">
+          <p class="kicker">02 · Funciones actuales y próximos pasos</p>
+          <h2>Una base funcional que sigue creciendo</h2>
+          <p>Aunque el desarrollo acaba de empezar, Potoo IDE ya ofrece editor y ejecución para Portugol Studio 2.0, VisuAlg, G-Portugol y Mapler, además de Calango y Potigol. La experiencia de aprendizaje sigue evolucionando.</p>
+        </div>
+        <div class="feature-list">
+          <article class="feature-item"><span class="feature-number">01</span><div><h3>Elige un lenguaje</h3><p>Explora Portugol Studio 2.0, VisuAlg, G-Portugol y Mapler, además de Calango y Potigol.</p><span class="planned-label">Implementado</span></div></article>
+          <article class="feature-item"><span class="feature-number">02</span><div><h3>Escribe en el editor</h3><p>Crea proyectos, edita archivos y organiza los pasos de tus algoritmos.</p><span class="planned-label">Implementado</span></div></article>
+          <article class="feature-item"><span class="feature-number">03</span><div><h3>Ejecuta y sigue el proceso</h3><p>Ejecuta algoritmos, introduce datos y consulta resultados y diagnósticos.</p><span class="planned-label">Implementado</span></div></article>
+          <article class="feature-item"><span class="feature-number">04</span><div><h3>Amplía el apoyo al aprendizaje</h3><p>La compatibilidad y los recursos didácticos siguen mejorando.</p><span class="planned-label">En desarrollo</span></div></article>
+        </div>
       </div>
     </section>
 
@@ -70,7 +88,7 @@ translations:
           </figure>
         </div>
         <div class="step-grid">
-          <article class="step-card"><span class="step-number">01</span><h3>Elige un lenguaje</h3><p>{{ ui.step }}</p></article>
+          <article class="step-card"><span class="step-number">01</span><h3>Elige un lenguaje</h3><p>Selecciona una variante de la familia Portugol o usa Potigol.</p></article>
           <article class="step-card"><span class="step-number">02</span><h3>Escribe el algoritmo</h3><p>Organiza y edita los pasos del programa en el editor.</p></article>
           <article class="step-card"><span class="step-number">03</span><h3>Ejecuta el programa</h3><p>Introduce los datos solicitados y sigue el procesamiento.</p></article>
           <article class="step-card"><span class="step-number">04</span><h3>Lee los resultados</h3><p>Consulta la salida y los diagnósticos de ejecución.</p></article>
@@ -81,15 +99,40 @@ translations:
 
     <section class="section soft" id="linguagens">
       <div class="wrap">
-        <div class="section-heading"><p class="kicker">04 · {{ ui.profiles }}</p><h2>{{ ui.profiles }}</h2><p>{{ ui.profile_intro }}</p></div>
-        {% include ide-profiles.html %}
+        <div class="section-heading language-heading">
+          <p class="kicker">04 · Lenguajes</p>
+          <h2>Distintas formas<br>de aprender</h2>
+          <p>Potoo IDE reúne lenguajes de programación y pseudolenguajes en un espacio de aprendizaje.</p>
+        </div>
+        <div class="language-panels">
+          <article class="language-panel"><span class="language-code">PT</span><h3>Portugol</h3><p>Familia de pseudolenguajes en portugués, con reglas propias para crear algoritmos.</p><div class="language-evaluation" aria-label="Variantes de la familia Portugol"><span>Portugol Studio 2.0</span><span>VisuAlg</span><span>G-Portugol</span><span>Mapler</span></div></article>
+          <article class="language-panel"><span class="language-code">CA</span><h3>Calango</h3><p>Pseudolenguaje en portugués para crear algoritmos y seguir su ejecución paso a paso.</p></article>
+          <article class="language-panel"><span class="language-code">PO</span><h3>Potigol</h3><p>Lenguaje con sintaxis portuguesa, tipado estático e inferencia de tipos.</p><div class="language-evaluation" aria-label="Recurso de Potigol"><span>Jerimum (Juegos 2D)</span></div></article>
+        </div>
+        <div class="language-evaluation" aria-label="Posibilidades en evaluación"><span class="evaluation-label">En evaluación:</span>
+          <span>PSeInt</span>
+          <span>Linotte</span>
+          <span>C0</span>
+          <span>Égua</span>
+          <span>Logic Basic</span>
+          <span class="evaluation-more">y otras</span>
+        </div>
       </div>
     </section>
 
     <section class="section deep" id="andamento">
-      <div class="wrap">
-        <div class="section-heading"><p class="kicker">05 · {{ ui.status_title }} {{ site.potoo_release_version }}</p><h2>{{ ui.gallery }}</h2><p>{{ ui.status }}</p></div>
-        {% include ide-gallery.html %}
+      <div class="wrap roadmap">
+        <div class="roadmap-intro">
+          <p class="kicker">05 · Avances</p>
+          <h2>Potoo IDE está dando sus primeros pasos</h2>
+          <p>La aplicación ya permite crear, editar y ejecutar algoritmos en Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango y Potigol. La compatibilidad y los recursos didácticos siguen evolucionando.</p>
+        </div>
+        <div class="roadmap-list">
+          <article class="roadmap-item is-current"><span class="roadmap-mark" aria-hidden="true">01</span><div><h3>Primeras opciones de programación</h3><p>Ejecución disponible para Portugol Studio 2.0, VisuAlg, G-Portugol, Mapler, Calango y Potigol.</p></div></article>
+          <article class="roadmap-item"><span class="roadmap-mark" aria-hidden="true">02</span><div><h3>Ampliar la compatibilidad</h3><p>Ampliar el soporte de las opciones actuales y mejorar los recursos de aprendizaje.</p></div></article>
+          <article class="roadmap-item"><span class="roadmap-mark" aria-hidden="true">03</span><div><h3>Mejorar el apoyo al aprendizaje</h3><p>Ampliar los diagnósticos y los recursos que ayudan a comprender los algoritmos.</p></div></article>
+          <article class="roadmap-item"><span class="roadmap-mark" aria-hidden="true">04</span><div><h3>Refinar la experiencia de uso</h3><p>Mejorar la IDE a medida que crecen el proyecto y su compatibilidad.</p></div></article>
+        </div>
       </div>
     </section>
 
@@ -101,14 +144,14 @@ translations:
             <h2>Descarga Potoo IDE</h2>
           </div>
           <div class="download-copy">
-            <p>{{ ui.download_intro }} {{ site.potoo_release_version }}.</p>
-            <p>{{ ui.arch }}</p>
+            <p>La versión {{ site.potoo_release_version }} está disponible para Linux.</p>
+            <p>Elige el formato y la arquitectura compatibles con tu equipo.</p>
             {% include download-buttons.html %}
           </div>
         </div>
         <dl class="download-meta">
-          <div><dt>Formatos</dt><dd>{{ ui.formats }}</dd></div>
-          <div><dt>Plataformas</dt><dd>{{ ui.format_meta }}</dd></div>
+          <div><dt>Formatos</dt><dd>DEB · RPM · Snap</dd></div>
+          <div><dt>Plataformas</dt><dd>Linux x86_64 · ARM64</dd></div>
           <div><dt>Licencia</dt><dd>GPL-3.0-or-later</dd></div>
           <div><dt>Tecnologías</dt><dd>Rust · GTK 4 · Relm4</dd></div>
         </dl>

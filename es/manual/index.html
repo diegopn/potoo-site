@@ -35,6 +35,7 @@ body_class: manual-page
           <li><a href="#sobre">¿Qué es Potoo IDE?</a></li>
           <li><a href="#estado">Estado actual</a></li>
           <li><a href="#fluxo">Flujo de uso</a></li>
+          <li><a href="#sinais-apos-operadores">Signos después de operadores binarios</a></li>
           <li><a href="#linguagens">Lenguajes y pseudolenguajes</a></li>
           <li><a href="#interpretadores">Intérpretes</a></li>
           <li><a href="#recursos">Funciones de la aplicación</a></li>
@@ -61,6 +62,11 @@ body_class: manual-page
         </section>
 
         {% include manual-app-guide.html kicker="Guía de uso" title="Cómo usar Potoo IDE" intro="Sigue los pasos a continuación. Las capturas muestran la interfaz en portugués. Selecciona una imagen para verla en su tamaño original." %}
+
+        <section id="sinais-apos-operadores">
+          <h2>Signos después de operadores binarios</h2>
+          <p>En todos los lenguajes y pseudolenguajes de Potoo, escriba entre paréntesis el operando con signo que aparece inmediatamente después de un operador binario. Por ejemplo, escriba <code>3 + (-2)</code>. Un valor con signo al inicio de una expresión, como en <code>x = -2</code>, sigue siendo válido cuando la sintaxis del lenguaje lo permite. Si la notación no admite agrupación con paréntesis, use una variable para el valor con signo. Cuando la referencia original acepta la forma sin paréntesis, esta es una regla de Potoo.</p>
+        </section>
 
         <section id="linguagens">
           <p class="kicker">04 · Lenguajes y pseudolenguajes</p>
@@ -114,6 +120,7 @@ body_class: manual-page
           <p class="kicker">05 · Intérpretes</p>
           <h2>Un intérprete para cada opción disponible</h2>
           <p>Cada opción que ejecuta Potoo IDE tiene un intérprete mantenido en su propio repositorio. La lista separa los dialectos de la familia Portugol de las demás opciones disponibles.</p>
+          <p>El intérprete de cada lenguaje define la sintaxis, los comandos, las funciones y el comportamiento del programa. La ejecución y la depuración usan el mismo intérprete. El IDE presenta los resultados y ofrece entrada, salida y recursos visuales. Si se rechaza una forma, consulte el diagnóstico y las indicaciones de Aprender y Depuración para encontrar la forma correcta.</p>
           <h3>Dialectos de la familia Portugol</h3>
           <ul class="manual-list">
             <li><span><strong>Portugol Studio 2.0:</strong> ejecuta programas, funciones y bibliotecas, con servicios de archivos y funciones interactivas proporcionados por la aplicación.<br><a href="{{ '/es/manual/portugol-studio/' | relative_url }}#interpretador">Conocer el intérprete</a></span></li>
