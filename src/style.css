@@ -814,9 +814,6 @@ img, svg { max-width: 100%; }
   #download .download-layout { grid-template-columns: 1fr; gap: 28px; }
   #download .download-copy { max-width: 760px; }
 }
-@media (min-width: 1001px) {
-  .language-group p { min-height: 4.8em; }
-}
 @media (min-width: 1001px) and (max-width: 1259px) {
   .language-groups { grid-template-columns: 1.12fr .94fr .94fr; }
   .language-group:first-child .language-group-links { gap: 4px; }
