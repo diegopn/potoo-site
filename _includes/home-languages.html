@@ -1,24 +1,17 @@
-<div class="language-panels">
-  {% for card in site.data.home_languages %}
-    <article class="language-panel">
-      <span class="language-code" aria-hidden="true">{{ card.code | escape }}</span>
-      <h3>
-        {% if card.slug %}
-          {% capture card_path %}{{ page.manual_path }}{{ card.slug }}/{% endcapture %}
-          <a href="{{ card_path | relative_url }}">{{ card.name | escape }}</a>
-        {% else %}
-          {{ card.name | escape }}
-        {% endif %}
-      </h3>
-      <p>{{ card.description[page.lang] | escape }}</p>
-      {% if card.variants %}
-        <div class="language-evaluation">
-          {% for variant in card.variants %}
-            {% capture variant_path %}{{ page.manual_path }}{{ variant.slug }}/{% if variant.anchor %}#{{ variant.anchor }}{% endif %}{% endcapture %}
-            <a href="{{ variant_path | relative_url }}">{% if variant.label %}{{ variant.label[page.lang] | escape }}{% else %}{{ variant.name | escape }}{% endif %}</a>
+<div class="language-groups">
+  {% for group in site.data.home_languages %}
+    <article class="language-group">
+      <span class="language-group-code" aria-hidden="true">{{ group.code | escape }}</span>
+      <div class="language-group-content">
+        <h3>{{ group.title[page.lang] | escape }}</h3>
+        <p>{{ group.description[page.lang] | escape }}</p>
+        <ul class="language-group-links">
+          {% for language in group.languages %}
+            {% capture manual_path %}{{ page.manual_path }}{{ language.slug }}/{% endcapture %}
+            <li><a href="{{ manual_path | relative_url }}">{{ language.name | escape }}</a></li>
           {% endfor %}
-        </div>
-      {% endif %}
+        </ul>
+      </div>
     </article>
   {% endfor %}
 </div>
