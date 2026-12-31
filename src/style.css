@@ -461,7 +461,7 @@ img, svg { max-width: 100%; }
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin: 16px 0 0;
+  margin: 32px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -813,6 +813,9 @@ img, svg { max-width: 100%; }
 @media (max-width: 950px) {
   #download .download-layout { grid-template-columns: 1fr; gap: 28px; }
   #download .download-copy { max-width: 760px; }
+}
+@media (min-width: 1001px) {
+  .language-group p { max-width: 30ch; text-wrap: balance; }
 }
 @media (min-width: 1001px) and (max-width: 1259px) {
   .language-groups { grid-template-columns: 1.12fr .94fr .94fr; }
