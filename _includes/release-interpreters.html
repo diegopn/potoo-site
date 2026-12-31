@@ -1,4 +1,4 @@
-{% if page.lang == 'pt-BR' %}{% assign release = site.data.release_040.pt %}{% assign manual_base = '/manual/' %}{% elsif page.lang == 'es' %}{% assign release = site.data.release_040.es %}{% assign manual_base = '/es/manual/' %}{% else %}{% assign release = site.data.release_040.en %}{% assign manual_base = '/en/manual/' %}{% endif %}
+{% if page.lang == 'pt-BR' %}{% assign release = site.data.release_050.pt %}{% assign manual_base = '/manual/' %}{% elsif page.lang == 'es' %}{% assign release = site.data.release_050.es %}{% assign manual_base = '/es/manual/' %}{% else %}{% assign release = site.data.release_050.en %}{% assign manual_base = '/en/manual/' %}{% endif %}
 {% for interpreter in release.interpreters %}
 <h3>{{ release.inter | escape }} {{ interpreter.name | escape }}</h3>
 <ul class="manual-list"><li><span>

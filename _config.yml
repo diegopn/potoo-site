@@ -1,7 +1,7 @@
 title: Potoo IDE
 name: Potoo IDE
-description: IDE desktop em desenvolvimento para aprender lógica com variantes da família Portugol, a pseudolinguagem Calango e a linguagem de programação Potigol.
-potoo_release_version: "0.4.0"
+description: "IDE de programação e pseudocódigo para aprender algoritmos"
+potoo_release_version: "0.5.0"
 social_image: "/src/assets/images/potoo-mascot-v4.png"
 social_image_alt:
   pt: "Mascote verde do Potoo IDE empoleirado em um galho."
@@ -11,9 +11,9 @@ application:
   name: Potoo IDE
   category: DeveloperApplication
   descriptions:
-    pt-BR: "IDE desktop em desenvolvimento para aprender lógica com variantes da família Portugol, a pseudolinguagem Calango e a linguagem de programação Potigol."
-    es: "IDE de escritorio en desarrollo para aprender lógica con variantes de la familia Portugol, el pseudolenguaje Calango y el lenguaje de programación Potigol."
-    en: "Desktop IDE in development for learning logic with Portugol family variants, the Calango pseudolanguage, and the Potigol programming language."
+    pt-BR: "IDE de programação e pseudocódigo para aprender algoritmos"
+    es: "IDE de programación y pseudocódigo para aprender algoritmos"
+    en: "Programming and pseudocode IDE for learning algorithms"
 author:
   name: "Diego Pereira do Nascimento"
   url: "https://diegopn.github.io/"
@@ -40,3 +40,4 @@ exclude:
   - README.md
   - .gitignore
   - docs/superpowers/
+  - scripts/

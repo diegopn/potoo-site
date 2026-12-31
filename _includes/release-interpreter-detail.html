@@ -1,7 +1,7 @@
-{% if page.lang == 'pt-BR' %}{% assign release = site.data.release_040.pt %}{% elsif page.lang == 'es' %}{% assign release = site.data.release_040.es %}{% else %}{% assign release = site.data.release_040.en %}{% endif %}
+{% if page.lang == 'pt-BR' %}{% assign release = site.data.release_050.pt %}{% elsif page.lang == 'es' %}{% assign release = site.data.release_050.es %}{% else %}{% assign release = site.data.release_050.en %}{% endif %}
 {% assign interpreter = release.interpreters | where: 'slug', include.slug | first %}
 <section id="interpretador">
-  <p class="kicker">Potoo IDE 0.4.0</p>
+  <p class="kicker">Potoo IDE {{ site.potoo_release_version }}</p>
   <h2>{{ release.inter | escape }} {{ interpreter.name | escape }}</h2>
   <p>{{ interpreter.description | escape }}</p>
   <p><a href="https://github.com/diegopn/{{ interpreter.repo | escape }}">{{ release.repo | escape }}</a></p>

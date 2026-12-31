@@ -1,0 +1,425 @@
+{
+  "pt": {
+    "heading": "Recursos por linguagem",
+    "intro": "Os 13 perfis oferecem execução, diagnósticos, autocompletar, depuração passo a passo e orientação didática. As explicações disponíveis dependem do trecho de código.",
+    "cols": [
+      "Linguagem",
+      "Arquivo",
+      "Autocompletar",
+      "Depuração",
+      "Orientação"
+    ],
+    "yes": "Disponível",
+    "no": "Indisponível",
+    "special": "O simulador de robô está disponível em AP CSP, os gráficos em AlgoBox e a prévia de jogos em Potigol.",
+    "inter": "Interpretador de",
+    "usage": "Usar no Potoo IDE",
+    "steps": [
+      "Crie um projeto com este perfil ou abra um arquivo com a extensão indicada.",
+      "Salve o código e selecione Executar. Responda às solicitações na aba Saída.",
+      "Abra o depurador, selecione Iniciar depuração e avance um passo para observar a execução."
+    ],
+    "repo": "Repositório do interpretador",
+    "reference": "Referência da linguagem",
+    "profiles": [
+      {
+        "name": "Portugol Studio 2.0",
+        "ext": "por",
+        "completion": true
+      },
+      {
+        "name": "VisuAlg",
+        "ext": "alg",
+        "completion": true
+      },
+      {
+        "name": "G-Portugol",
+        "ext": "gpt",
+        "completion": true
+      },
+      {
+        "name": "Mapler",
+        "ext": "mapler",
+        "completion": true
+      },
+      {
+        "name": "Calango",
+        "ext": "clg",
+        "completion": true
+      },
+      {
+        "name": "Potigol",
+        "ext": "poti",
+        "completion": true
+      },
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "completion": true
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "completion": true
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "completion": true
+      },
+      {
+        "name": "Glossa",
+        "ext": "glossa",
+        "completion": true
+      },
+      {
+        "name": "Pseudocódigo Cambridge",
+        "ext": "cpseudo",
+        "completion": true
+      },
+      {
+        "name": "AlgoBox",
+        "ext": "algobox",
+        "completion": true
+      },
+      {
+        "name": "LSE",
+        "ext": "lse",
+        "completion": true
+      }
+    ],
+    "interpreters": [
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "slug": "pseint",
+        "repo": "potoo-pseint-interpreter",
+        "description": "O interpretador executa o pseudocódigo de PSeInt com entrada e saída, decisões, repetições, vetores e subprocessos. A referência do PSeInt original inclui perfis cujas opções podem variar em relação ao IDE."
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "slug": "sl",
+        "repo": "potoo-sl-interpreter",
+        "description": "O interpretador executa programas SL com declarações, expressões, controle de fluxo e rotinas. A extensão usada no IDE é .sl."
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "slug": "ap-csp-pseudocode",
+        "repo": "potoo-ap-csp-pseudocode-interpreter",
+        "description": "O interpretador executa o subconjunto de pseudocódigo AP CSP implementado no IDE. Os comandos de robô usam a grade do painel Simulador."
+      },
+      {
+        "name": "Glossa",
+        "ext": "glossa",
+        "slug": "glossa",
+        "repo": "potoo-glossa-interpreter",
+        "description": "O interpretador executa algoritmos na notação educacional grega Glossa."
+      },
+      {
+        "name": "Pseudocódigo Cambridge",
+        "ext": "cpseudo",
+        "slug": "cambridge-pseudocode",
+        "repo": "potoo-cambridge-pseudocode-interpreter",
+        "description": "O interpretador executa o perfil de pseudocódigo Cambridge 2027–2029."
+      },
+      {
+        "name": "AlgoBox",
+        "ext": "algobox",
+        "slug": "algobox",
+        "repo": "potoo-algobox-interpreter",
+        "description": "O interpretador executa algoritmos AlgoBox e fornece dados para a apresentação de gráficos."
+      },
+      {
+        "name": "LSE",
+        "ext": "lse",
+        "slug": "lse",
+        "repo": "potoo-lse-interpreter",
+        "description": "O interpretador executa programas na linguagem educacional francesa LSE."
+      }
+    ]
+  },
+  "en": {
+    "heading": "Features by language",
+    "intro": "All 13 profiles provide execution, diagnostics, completion, step debugging and learning guidance. Available explanations depend on the source line.",
+    "cols": [
+      "Language",
+      "File",
+      "Completion",
+      "Debugging",
+      "Guidance"
+    ],
+    "yes": "Available",
+    "no": "Unavailable",
+    "special": "AP CSP includes the robot simulator, AlgoBox includes plots and Potigol includes the game preview.",
+    "inter": "Interpreter for",
+    "usage": "Using it in Potoo IDE",
+    "steps": [
+      "Create a project with this profile or open a file with the indicated extension.",
+      "Save the code and select Run. Respond to input requests in the Output tab.",
+      "Open the debugger, select Start debugging, and step forward to observe execution."
+    ],
+    "repo": "Interpreter repository",
+    "reference": "Language reference",
+    "profiles": [
+      {
+        "name": "Portugol Studio 2.0",
+        "ext": "por",
+        "completion": true
+      },
+      {
+        "name": "VisuAlg",
+        "ext": "alg",
+        "completion": true
+      },
+      {
+        "name": "G-Portugol",
+        "ext": "gpt",
+        "completion": true
+      },
+      {
+        "name": "Mapler",
+        "ext": "mapler",
+        "completion": true
+      },
+      {
+        "name": "Calango",
+        "ext": "clg",
+        "completion": true
+      },
+      {
+        "name": "Potigol",
+        "ext": "poti",
+        "completion": true
+      },
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "completion": true
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "completion": true
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "completion": true
+      },
+      {
+        "name": "Glossa",
+        "ext": "glossa",
+        "completion": true
+      },
+      {
+        "name": "Cambridge pseudocode",
+        "ext": "cpseudo",
+        "completion": true
+      },
+      {
+        "name": "AlgoBox",
+        "ext": "algobox",
+        "completion": true
+      },
+      {
+        "name": "LSE",
+        "ext": "lse",
+        "completion": true
+      }
+    ],
+    "interpreters": [
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "slug": "pseint",
+        "repo": "potoo-pseint-interpreter",
+        "description": "The interpreter runs PSeInt pseudocode with input and output, decisions, loops, arrays, and subprocesses. The original PSeInt reference includes profiles whose options may differ in the IDE."
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "slug": "sl",
+        "repo": "potoo-sl-interpreter",
+        "description": "The interpreter runs SL programs with declarations, expressions, control flow, and routines. The IDE uses the .sl extension."
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "slug": "ap-csp-pseudocode",
+        "repo": "potoo-ap-csp-pseudocode-interpreter",
+        "description": "The interpreter runs the subset of AP CSP pseudocode implemented in the IDE. Robot commands use the grid in the Simulator panel."
+      },
+      {
+        "name": "Glossa",
+        "ext": "glossa",
+        "slug": "glossa",
+        "repo": "potoo-glossa-interpreter",
+        "description": "The interpreter runs algorithms in the Greek educational notation Glossa."
+      },
+      {
+        "name": "Cambridge pseudocode",
+        "ext": "cpseudo",
+        "slug": "cambridge-pseudocode",
+        "repo": "potoo-cambridge-pseudocode-interpreter",
+        "description": "The interpreter runs the Cambridge 2027–2029 pseudocode profile."
+      },
+      {
+        "name": "AlgoBox",
+        "ext": "algobox",
+        "slug": "algobox",
+        "repo": "potoo-algobox-interpreter",
+        "description": "The interpreter runs AlgoBox algorithms and provides data for plots."
+      },
+      {
+        "name": "LSE",
+        "ext": "lse",
+        "slug": "lse",
+        "repo": "potoo-lse-interpreter",
+        "description": "The interpreter runs programs in the French educational language LSE."
+      }
+    ]
+  },
+  "es": {
+    "heading": "Recursos por lenguaje",
+    "intro": "Los 13 perfiles ofrecen ejecución, diagnósticos, autocompletado, depuración paso a paso y orientación didáctica. Las explicaciones disponibles dependen de la línea de código.",
+    "cols": [
+      "Lenguaje",
+      "Archivo",
+      "Autocompletado",
+      "Depuración",
+      "Orientación"
+    ],
+    "yes": "Disponible",
+    "no": "No disponible",
+    "special": "AP CSP incluye el simulador de robot, AlgoBox incluye gráficos y Potigol incluye la vista previa de juegos.",
+    "inter": "Intérprete de",
+    "usage": "Uso en Potoo IDE",
+    "steps": [
+      "Crea un proyecto con este perfil o abre un archivo con la extensión indicada.",
+      "Guarda el código y selecciona Ejecutar. Responde a las solicitudes en la pestaña Salida.",
+      "Abre el depurador, selecciona Iniciar depuración y avanza un paso para observar la ejecución."
+    ],
+    "repo": "Repositorio del intérprete",
+    "reference": "Referencia del lenguaje",
+    "profiles": [
+      {
+        "name": "Portugol Studio 2.0",
+        "ext": "por",
+        "completion": true
+      },
+      {
+        "name": "VisuAlg",
+        "ext": "alg",
+        "completion": true
+      },
+      {
+        "name": "G-Portugol",
+        "ext": "gpt",
+        "completion": true
+      },
+      {
+        "name": "Mapler",
+        "ext": "mapler",
+        "completion": true
+      },
+      {
+        "name": "Calango",
+        "ext": "clg",
+        "completion": true
+      },
+      {
+        "name": "Potigol",
+        "ext": "poti",
+        "completion": true
+      },
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "completion": true
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "completion": true
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "completion": true
+      },
+      {
+        "name": "Glossa",
+        "ext": "glossa",
+        "completion": true
+      },
+      {
+        "name": "Pseudocódigo Cambridge",
+        "ext": "cpseudo",
+        "completion": true
+      },
+      {
+        "name": "AlgoBox",
+        "ext": "algobox",
+        "completion": true
+      },
+      {
+        "name": "LSE",
+        "ext": "lse",
+        "completion": true
+      }
+    ],
+    "interpreters": [
+      {
+        "name": "PSeInt",
+        "ext": "psc",
+        "slug": "pseint",
+        "repo": "potoo-pseint-interpreter",
+        "description": "El intérprete ejecuta pseudocódigo de PSeInt con entrada y salida, decisiones, bucles, vectores y subprocesos. La referencia original de PSeInt incluye perfiles cuyas opciones pueden variar en el IDE."
+      },
+      {
+        "name": "SL (SLE)",
+        "ext": "sl",
+        "slug": "sl",
+        "repo": "potoo-sl-interpreter",
+        "description": "El intérprete ejecuta programas SL con declaraciones, expresiones, control de flujo y rutinas. El IDE usa la extensión .sl."
+      },
+      {
+        "name": "Pseudocódigo AP CSP",
+        "ext": "apcsp",
+        "slug": "ap-csp-pseudocode",
+        "repo": "potoo-ap-csp-pseudocode-interpreter",
+        "description": "El intérprete ejecuta el subconjunto de pseudocódigo AP CSP implementado en el IDE. Los comandos de robot usan la cuadrícula del panel Simulador."
+      },
+      {
+        "name": "Glossa",
+        "ext": "glossa",
+        "slug": "glossa",
+        "repo": "potoo-glossa-interpreter",
+        "description": "El intérprete ejecuta algoritmos en la notación educativa griega Glossa."
+      },
+      {
+        "name": "Pseudocódigo Cambridge",
+        "ext": "cpseudo",
+        "slug": "cambridge-pseudocode",
+        "repo": "potoo-cambridge-pseudocode-interpreter",
+        "description": "El intérprete ejecuta el perfil de pseudocódigo Cambridge 2027–2029."
+      },
+      {
+        "name": "AlgoBox",
+        "ext": "algobox",
+        "slug": "algobox",
+        "repo": "potoo-algobox-interpreter",
+        "description": "El intérprete ejecuta algoritmos AlgoBox y proporciona datos para gráficos."
+      },
+      {
+        "name": "LSE",
+        "ext": "lse",
+        "slug": "lse",
+        "repo": "potoo-lse-interpreter",
+        "description": "El intérprete ejecuta programas en el lenguaje educativo francés LSE."
+      }
+    ]
+  }
+}

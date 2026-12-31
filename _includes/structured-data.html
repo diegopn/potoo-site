@@ -42,6 +42,15 @@
       "url": {{ schema_site_url | jsonify }},
       "description": {{ schema_software_description | jsonify }},
       "applicationCategory": {{ site.application.category | jsonify }},
+      "softwareVersion": {{ site.potoo_release_version | jsonify }},
+      "operatingSystem": "Linux",
+      "downloadUrl": "https://github.com/diegopn/potoo-ide/releases/tag/v{{ site.potoo_release_version }}",
+      "screenshot": [
+        {% for shot in site.data.ide_listing.screenshots %}
+          {% capture shot_path %}/src/assets/images/ide/{{ shot.file }}{% endcapture %}
+          { "@type": "ImageObject", "url": {{ shot_path | absolute_url | jsonify }}, "caption": {{ shot.captions[schema_language] | jsonify }} }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ],
       "creativeWorkStatus": "In development",
       "image": {
         "@type": "ImageObject",

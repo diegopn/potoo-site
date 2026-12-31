@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Portugol Studio 2.0",
+    "extension": "por",
+    "slug": "portugol-studio"
+  },
+  {
+    "name": "VisuAlg",
+    "extension": "alg",
+    "slug": "visualg"
+  },
+  {
+    "name": "G-Portugol",
+    "extension": "gpt",
+    "slug": "g-portugol"
+  },
+  {
+    "name": "Portugol Mapler",
+    "extension": "mapler",
+    "slug": "mapler"
+  },
+  {
+    "name": "Calango",
+    "extension": "clg",
+    "slug": "calango"
+  },
+  {
+    "name": "Potigol",
+    "extension": "poti",
+    "slug": "potigol"
+  },
+  {
+    "name": "PSeInt",
+    "extension": "psc",
+    "slug": "pseint"
+  },
+  {
+    "name": "SL/SLE",
+    "extension": "sl",
+    "slug": "sl"
+  },
+  {
+    "name": "AP CSP pseudocode",
+    "extension": "apcsp",
+    "slug": "ap-csp-pseudocode"
+  },
+  {
+    "name": "Glossa",
+    "extension": "glossa",
+    "slug": "glossa"
+  },
+  {
+    "name": "Cambridge pseudocode",
+    "extension": "cpseudo",
+    "slug": "cambridge-pseudocode"
+  },
+  {
+    "name": "AlgoBox",
+    "extension": "algobox",
+    "slug": "algobox"
+  },
+  {
+    "name": "LSE",
+    "extension": "lse",
+    "slug": "lse"
+  }
+]
